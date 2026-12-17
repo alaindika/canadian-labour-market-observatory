@@ -1,0 +1,362 @@
+﻿Code;Type de structure;Nom;Description
+A;Catégorie;Habiletés;Aptitudes innées et développées facilitant l’acquisition de connaissances et de compétences requises pour effectuer le travail attendu.
+A.01;Sous-catégorie;Habiletés cognitives;Habiletés ayant une incidence sur l’acquisition et l’application de connaissances dans l’exécution de diverses activités mentales au travail.
+A.01.a;Groupe de similitude;Habiletés à générer des idées et à raisonner;
+A.01.a.01;Descripteur;Ordonner de l’information;L’habileté à disposer des éléments ou des actions dans un certain ordre ou un modèle, conformément à une règle spécifique ou à un ensemble de règles comme les séquences de chiffres, de lettres, de mots, d’images et d’opérations mathématiques.
+A.01.a.02;Descripteur;Souplesse dans la catégorisation;L’habileté à générer ou à utiliser un ensemble de règles pour combiner ou regrouper des choses de différentes façons.
+A.01.a.03;Descripteur;Raisonnement déductif;L’habileté à appliquer des règles générales pour formuler des réponses logiques à des problèmes spécifiques.
+A.01.a.04;Descripteur;Raisonnement inductif;L’habileté à combiner des éléments d’information pour former des règles générales ou des conclusions, ce qui comprend de trouver une relation entre des événements apparemment sans liens.
+A.01.a.05;Descripteur;Facilité à concevoir des idées;L’habileté à imaginer plusieurs idées sur un même sujet.
+A.01.a.06;Descripteur;Détection de problèmes;L’habileté à identifier un problème existant ou potentiel. Il ne s'agit pas de résoudre le problème, mais seulement d’en reconnaître la présence.
+A.01.b;Groupe de similitude;Habiletés quantitatives;
+A.01.b.01;Descripteur;Habileté numériques;L’habileté à effectuer des opérations arithmétiques telles que des additions, des soustractions, des multiplications et des divisions.
+A.01.b.02;Descripteur;Raisonnement mathématique;L’habileté à choisir les bonnes méthodes ou formules mathématiques pour résoudre un problème.
+A.01.c;Groupe de similitude;Habiletés de mémoire;
+A.01.c.01;Descripteur;Mémorisation;L’habileté à se souvenir d’informations tels que des mots, des chiffres, des images ou des procédures.
+A.01.c.02;Descripteur;Tâches multiples;L’habileté à alterner entre deux ou plusieurs activités ou sources d’information comme des conversations, des sons, le toucher ou d’autres stimuli, pendant la même période.
+A.01.c.03;Descripteur;Identification de motifs;L'habileté à identifier, à repérer ou à détecter un motif connu, tel qu'une figure, un objet, un mot ou un son, qui est dissimulé parmi d'autres informations ou matériaux.
+A.01.c.04;Descripteur;Vitesse d’organisation de motifs;L’habileté à combiner et à organiser rapidement de l’information pour obtenir des structures ou modèles significatifs.
+A.01.c.05;Descripteur;Vitesse de perception;L’habileté à comparer avec rapidité et précision les similitudes et les différences entre des ensembles de lettres, de chiffres, d’objets, d’images ou de modèles. Les éléments à comparer peuvent être présentés en même temps, l'un après l'autre ou à partir d'un objet mémorisé.
+A.01.d;Groupe de similitude;Habiletés spatiales;
+A.01.d.01;Descripteur;Orientation spatiale;L’habileté à connaître son emplacement dans l’environnement ou à savoir où se trouvent des objets par rapport à soi.
+A.01.d.02;Descripteur;Visualisation spatiale;L’habileté à visualiser des formes géométriques, à comprendre la représentation bidimensionnelle d’objets en trois dimensions et à reconnaître les relations résultant du mouvement des objets dans l’espace.
+A.01.e;Groupe de similitude;Habiletés de communication;
+A.01.e.01;Descripteur;Habileté verbale;L'habileté à comprendre le sens et l'usage précis des mots, les idées qui leurs sont associées ainsi que leurs relations et à les utiliser dans le contexte approprié afin de présenter verbalement des informations ou idées clairement.
+A.01.e.02;Descripteur;Compréhension écrite;L’habileté à lire et à comprendre de l’information et les idées présentées par écrit.
+A.01.e.03;Descripteur;Expression écrite;L’habileté à communiquer des informations et des idées par écrit, en adaptant le style d'écriture à l’auditoire afin qu’il puisse comprendre.
+A.01.f;Groupe de similitude;Autres habiletés cognitives;
+A.01.f.01;Descripteur;Attention sélective;L’habileté à se concentrer sur une tâche pendant un certain temps sans se laisser distraire.
+A.01.f.02;Descripteur;Perception des formes;L’habileté à remarquer les détails, à effectuer des comparaisons ou distinctions visuelles et à identifier des différences dans les formes, les nuances, les dimensions ou les motifs dans divers types d’informations, de matériaux, d’environnements ou d’autres contextes visuels.
+A.01.f.03;Descripteur;Habileté générale à apprendre;L’habileté à saisir, à comprendre et à assimiler de nouvelles informations et instructions ainsi que leurs principes sous-jacents et à les filtrer par le raisonnement et le jugement.
+A.02;Sous-catégorie;Habiletés physiques;Habiletés à effectuer des activités physiques nécessitant de la force, de l’endurance, de la souplesse, de l’équilibre ou de la coordination.
+A.02.a;Groupe de similitude;Habiletés de force physique;
+A.02.a.01;Descripteur;Force du torse;L’habileté à exercer les muscles abdominaux et lombaires pour soutenir une partie du corps de façon répétée ou continue dans le temps, sans céder ni se fatiguer.
+A.02.a.02;Descripteur;Force statique;L’habileté à exercer une force musculaire pour soulever, pousser, tirer, transporter ou transférer des objets.
+A.02.a.03;Descripteur;Force dynamique;L’habileté à exercer une force musculaire de façon répétée ou continue. Cela implique une endurance musculaire et une résistance à la fatigue musculaire.
+A.02.a.04;Descripteur;Force explosive;L’habileté à exercer de brèves impulsions de force musculaire pour se propulser comme sauter ou sprinter, pour lancer un objet ou pour appliquer une force à l'aide d'un outil.
+A.02.b;Groupe de similitude;Flexibilité, équilibre et coordination;
+A.02.b.01;Descripteur;Coordination de plusieurs membres;L’habileté à coordonner deux ou plusieurs membres, tels que deux bras, deux jambes ou une jambe et un bras, tout en étant en position assise, debout ou allongée. Cela ne comprend pas l’exécution des activités pendant que le corps entier est en mouvement.
+A.02.b.02;Descripteur;Coordination globale du corps;L’habileté à coordonner les mouvements des bras, des jambes et du torse lorsque l’ensemble du corps est en mouvement.
+A.02.b.03;Descripteur;Équilibre global du corps;L’habileté à maintenir ou à rétablir l’équilibre du corps ou à rester debout lorsque l’on est dans une position instable.
+A.02.b.04;Descripteur;Flexibilité corporelle;L’habileté à se pencher, à s'étirer, à se tourner ou à atteindre avec le corps, les bras ou les jambes, selon les besoins.
+A.02.c;Groupe de similitude;Endurance;
+A.02.c.01;Descripteur;Endurance;L’habileté à effectuer des activités physiques intenses pendant de longues périodes sans s’essouffler.
+A.03;Sous-catégorie;Habiletés psychomotrices;Habiletés nécessaires pour manipuler et contrôler des objets.
+A.03.a;Groupe de similitude;Habiletés de manipulations fines;
+A.03.a.01;Descripteur;Stabilité des bras et des mains;L’habilité à garder la main et le bras stables tout en les déplaçant ou en les maintenant dans une position précise.
+A.03.a.02;Descripteur;Dextérité digitale;L’habileté à effectuer des mouvements précis et coordonnés des doigts d’une ou des deux mains pour attraper, manipuler ou assembler de petits objets.
+A.03.a.03;Descripteur;Dextérité manuelle;L’habileté à bouger une main, une main avec un bras ou les deux mains pour saisir, manipuler ou assembler des objets ou outils.
+A.03.b;Groupe de similitude;Contrôler les habiletés de mouvement;
+A.03.b.01;Descripteur;Coordination œil-main;L’habileté à coordonner la vue et le mouvement des mains et des doigts pour exécuter des mouvements précis.
+A.03.b.02;Descripteur;Maîtrise de la cadence;L’habileté à synchroniser ses mouvements ou ceux d’une pièce d'équipement en fonction du changement de la vitesse ou de la direction d’un objet en mouvement.
+A.03.b.03;Descripteur;Contrôle des réglages;L’habileté à régler les commandes d’une machine ou d’un véhicule à des positions exactes.
+A.03.b.04;Descripteur;Réaction à plusieurs signaux;L’habileté à choisir rapidement entre un ou plusieurs mouvements avec la main, le doigt ou le pied en réponse à l’apparition de deux ou plusieurs signaux différents, tels que les lumières, les sons ou les images.
+A.03.c;Groupe de similitude;Habiletés de temps de réaction et de vitesse;
+A.03.c.01;Descripteur;Temps de réaction;L’habileté à réagir rapidement avec un ou plusieurs membres dès l'apparition d'un stimulus, tel que le bruit, la lumière ou une image.
+A.03.c.02;Descripteur;Rapidité de mouvement des membres;L’habileté à bouger rapidement les bras et les jambes.
+A.03.c.03;Descripteur;Mouvement des doigts, mains et poignets;L’habileté à faire des mouvements rapides, simples et répétés des doigts, des mains et des poignets.
+A.04;Sous-catégorie;Habiletés sensorielles;Habiletés nécessaires pour effectuer des activités qui nécessitent une perception visuelle, auditive, tactile, olfactive ou vocale.
+A.04.a;Groupe de similitude;Habiletés auditives et verbales;
+A.04.a.01;Descripteur;Concentration auditive;L’habileté à accorder toute son attention à une seule source sonore en présence d’autres sons distrayants.
+A.04.a.02;Descripteur;Sensibilité auditive;L’habileté à détecter ou à distinguer les différences entre des sons en termes de ton et de volume.
+A.04.a.03;Descripteur;Clarté du langage;L’habileté à articuler et à prononcer clairement les mots afin que les autres puissent vous comprendre lorsque vous parlez.
+A.04.a.04;Descripteur;Reconnaissance de la parole;L’habileté à reconnaître la voix et à comprendre le discours d’une autre personne.
+A.04.a.05;Descripteur;Localisation de sources sonores;L’habileté à identifier la direction, l’origine et la distance d’où provient un son.
+A.04.b;Groupe de similitude;Habiletés visuelles;
+A.04.b.01;Descripteur;Vision de loin;L’habileté à voir les détails d'objets et de personnes à distance.
+A.04.b.02;Descripteur;Vision de près;L’habileté à voir les détails à courte distance.
+A.04.b.03;Descripteur;Vision périphérique;L’habileté à voir des objets, des personnes ou leurs mouvements dans le champ de vision périphérique lorsque l’on regarde devant soi.
+A.04.b.04;Descripteur;Perception de la profondeur;L’habileté de discerner parmi plusieurs objets lequel est le plus près ou le plus éloigné de soi ou d’estimer la distance entre un objet et soi-même.
+A.04.b.05;Descripteur;Tolérance aux éblouissements;L’habileté à voir des objets ou des personnes en présence d'une lumière éblouissante ou d'un éclairage intense.
+A.04.b.06;Descripteur;Vision nocturne;L’habileté à voir dans des conditions de faible luminosité.
+A.04.c;Groupe de similitude;Autres habiletés sensorielles;
+A.04.c.01;Descripteur;Perception des couleurs;L’habileté à faire correspondre ou à repérer les différences ou similarités entre les couleurs, y compris les nuances de couleur et leur éclat.
+B;Catégorie;Attributs personnels;Caractéristiques personnelles innées et développées par l'entremise du contexte social et des expériences personnelles auxquelles l'individu est exposé. Ces qualités influencent la façon d'être et de faire et sont considérées comme des plus-values pour la performance au travail.
+B.01;Sous-catégorie;Traits sociaux;Les caractéristiques personnelles liées aux attitudes positives que l'on a envers les autres et qui mènent le plus souvent à de bonnes relations.
+B.01.a;Groupe de similitude;Influence sociale;
+B.01.a.01;Descripteur;Leadership;La qualité de mener d’autres personnes vers l’atteinte d'un but commun en les guidant, les influençant et les inspirant.
+B.01.b;Groupe de similitude;Orientation interpersonnelle;
+B.01.b.01;Descripteur;Préoccupation des autres;La qualité d’être empathique aux sentiments et aux besoins des autres et d'être compréhensif et serviable.
+B.01.b.02;Descripteur;Collaboration;La qualité de contribuer et de travailler en coopération tout en étant solidaire et inclusif à l'endroit des autres pour atteindre un objectif commun.
+B.01.b.03;Descripteur;Orientation axée sur le service;La qualité de rechercher activement des moyens pour aider, servir ou assister les autres.
+B.01.b.05;Descripteur;Orientation sociale;La qualité de chercher à travailler avec les autres et d'être en relation avec eux dans le travail.
+B.02;Sous-catégorie;Amélioration de soi;Les caractéristiques personnelles liées à l'amélioration de ses connaissances, de son statut ou de son caractère par ses propres efforts.
+B.02.a;Groupe de similitude;Réglage;
+B.02.a.01;Descripteur;Adaptabilité;La qualité de s'adapter à des changements attendus ou inattendus et à des situations différentes tout en continuant à atteindre des objectifs passés ou renouvelés.
+B.02.a.03;Descripteur;Tolérance au stress;La qualité d’être capable de rester calme, sans se laisser emporter par des situations stressantes et de gérer efficacement lesdites situations.
+B.02.b;Groupe de similitude;Orientation auto-réflexive;
+B.02.c;Groupe de similitude;Orientation de l'apprentissage;
+B.02.c.01;Descripteur;Apprentissage actif;La qualité de chercher de manière proactive à comprendre les implications de nouvelles informations dans le milieu de travail actuel et en changement.
+B.03;Sous-catégorie;Attributs axés sur les résultats;Les caractéristiques personnelles liées aux conducteurs qui amènent les choses à leur terme.
+B.03.a;Groupe de similitude;Orientation vers la réalisation;
+B.03.a.07;Descripteur;Autonomie;La qualité d’établir ses propres méthodes de travail, d'exécuter ses tâches sous peu ou sans supervision et de se fier à soi-même pour exécuter les tâches requises.
+B.04;Sous-catégorie;Conscience professionnelle;Les caractéristiques personnelles en lien aux motivations liées au respect des engagements.
+B.04.a;Groupe de similitude;Le sens des responsabilités;
+B.05;Sous-catégorie;Pensée dynamique;Les caractéristiques personnelles liées aux bouillonnements d'idées et à une pensée critique.
+B.05.a;Groupe de similitude;Réflexion pratique;
+B.05.a.02;Descripteur;Pensée analytique;La qualité d'analyser des informations et d’utiliser la logique pour aborder des questions et des problèmes.
+B.05.a.03;Descripteur;Souci du détail; La qualité d'être méticuleux et minutieux dans l’exécution des tâches.
+B.05.b;Groupe de similitude;Pensée non conventionnelle;
+B.05.b.01;Descripteur;Créativité;La qualité de développer des idées hors du commun ou ingénieuses sur un sujet donné ou une situation particulière, ou de développer des solutions originales pour résoudre des problèmes.
+B.05.b.02;Descripteur;Esprit d’innovation;La qualité d’adopter une autre façon de penser pour trouver de nouveaux produits ou services, d'apporter une amélioration ou d'élaborer une nouvelle approche.
+C;Catégorie;Intérêts;Champs d’intérêts liés aux professions basés sur les activités dominantes et le type de travail.
+C.01;Sous-catégorie;Codes Holland;Les codes Holland, aussi connu sous l’abréviation RIASEC, font référence aux six types de personnalités d'intérêt de John L. Holland. Chacun d'entre eux est caractérisé par les activités, les préférences et les intérêts dominants les plus souvent attendus.
+C.01.a;Groupe de similitude;Intérêts - Codes Holland;
+C.01.a.01;Descripteur;Réaliste;Les professions de type réaliste se caractérisent par la prédominance d'activités qui impliquent la manipulation explicite, ordonnée ou systématique d'objets, d'outils, de machines et d'animaux. La plupart de ces professions impliquent peu de tâches administratives ou de travail en étroite collaboration avec les autres.
+C.01.a.02;Descripteur;Investigateur;"Les professions de type investigateur se caractérisent par la prédominance d’activités qui impliquent l'observation et l'investigation systématique ou créative de phénomènes physiques, biologiques ou culturels. Ces professions exigent une réflexion approfondie et impliquent souvent de travailler avec des idées, de rechercher des faits et de résoudre mentalement des problèmes.
+"
+C.01.a.03;Descripteur;Artistique;"Les professions de type artistique se caractérisent par la prédominance d’activités qui impliquent une expression artistique pour créer, composer ou produire des arts visuels, littéraires, appliqués ou du spectacle. Ces professions impliquent fréquemment de travailler avec des formes, des concepts et des modèles, et nécessitent souvent l'expression de soi ainsi que l'accomplissement d'un travail qui ne requiert pas de suivre un ensemble de règles claires.
+"
+C.01.a.04;Descripteur;Social;Les professions de type social se caractérisent par la prédominance d’activités qui impliquent une interaction directe avec les autres pour informer, instruire, aider, développer, guérir ou éclairer. Ces professions impliquent souvent d'aider ou de rendre service aux autres, d'enseigner, de travailler ou de communiquer avec les gens.
+C.01.a.05;Descripteur;Entreprenant;Les professions de type entreprenant se caractérisent par la prédominance d'activités orientées vers l'action pour atteindre des objectifs organisationnels ou personnels. Ces professions impliquent fréquemment de démarrer et de réaliser des projets, d'influencer, de diriger ou de mobiliser des personnes, de prendre des décisions, et nécessitent parfois de prendre des risques et de gérer les affaires.
+C.01.a.06;Descripteur;Conventionnel;Les professions de type conventionnel se caractérisent par la prédominance d'activités qui impliquent de suivre un ensemble de procédures et de routines. Ces activités peuvent inclure la manipulation systématique de données comme la tenue de registres, le classement de documents, la reproduction de documents, l'organisation de données écrites et numériques selon un plan prédéterminé, l'exploitation d’entreprises et le traitement de données. Ces professions nécessitent souvent de suivre une ligne d'autorité claire et impliquent généralement de travailler avec des données et des détails plutôt qu'avec des idées.
+F;Catégorie;Compétences;Capacités développées qu'un individu doit avoir pour effectuer efficacement son travail, son rôle, ses fonctions ou ses tâches.
+F.01;Sous-catégorie;Compétences fondamentales;Capacités développées qui facilitent l’acquisition plus rapide d’autres compétences et connaissances.
+F.01.a;Groupe de similitude;Compétences verbales;
+F.01.a.01;Descripteur;Communication verbale : écoute active;La capacité d’écouter attentivement ce que les autres disent, de prendre le temps de comprendre les idées présentées, de poser des questions au besoin et d'éviter d’interrompre de façon inappropriée la personne qui parle.
+F.01.a.02;Descripteur;Communication verbale : compréhension orale;La capacité d’écouter et de comprendre des informations et des idées présentées par des mots et des phrases.
+F.01.a.03;Descripteur;Communication verbale : expression orale;La capacité de parler aux autres pour transmettre de l’information efficacement.
+F.01.b;Groupe de similitude;Compétences en lecture et en écriture;
+F.01.b.01;Descripteur;Compréhension de lecture; La capacité de comprendre des informations écrites présentées sous forme de mots, de phrases, de paragraphes, de symboles et d'images dans des documents liés au travail.
+F.01.b.02;Descripteur;Rédaction;La capacité de communiquer par écrit en utilisant des mots, des phrases, des paragraphes, des symboles et des images adaptés aux besoins du public.
+F.01.c;Groupe de similitude;Compétences mathématiques;
+F.01.c.01;Descripteur;Numératie;La capacité de comprendre, d'utiliser et de communiquer des chiffres et d'autres informations mathématiques présentées sous forme de mots, de chiffres, de symboles et de graphiques.
+F.01.c.02;Descripteur;Littératie numérique;La capacité de comprendre et d'utiliser des dispositifs et des outils numériques pour obtenir, échanger, créer ou traiter des informations numériques de manière sécurisée.
+F.02;Sous-catégorie;Compétences analytiques;Capacités développées dont une personne a besoin pour traiter de l’information et des données de façon logique en vue d’obtenir des résultats utilisables.
+F.02.a;Groupe de similitude;Compétences en matière d'analyse des processus;
+F.02.a.01;Descripteur;Pensée critique;La capacité d'utiliser la logique et le raisonnement pour questionner, interpréter et analyser divers types d'informations afin de former une conclusion ou un jugement fondé sur des preuves.
+F.02.a.02;Descripteur;Stratégies d’apprentissage et d’enseignement;La capacité de choisir et d'utiliser des méthodes et des procédures de formation et d’enseignement adaptées à la situation lors de l’apprentissage ou de l'enseignement de nouvelles matières.
+F.02.a.03;Descripteur;Prise de décisions;La capacité d’évaluer des solutions ou des options réalisables et de déterminer le choix le plus approprié en fonction des résultats anticipés et de l’alignement avec les objectifs.
+F.02.b;Groupe de similitude;Compétences en matière d'analyse des opérations et des systèmes;
+F.02.b.01;Descripteur;Évaluation;La capacité d’identifier et d’appliquer de manière systématique des critères, des indicateurs et des outils de mesure à des intervalles définis afin d’évaluer l’efficacité, la valeur, l’impact ou la performance de produits, services, processus, programmes ou politiques.
+F.02.b.03;Descripteur;Analyse de systèmes;La capacité de déterminer comment un système devrait fonctionner et comment des changements de condition, d’opération et d’environnement affecteront les résultats.
+F.02.b.05;Descripteur;Résolution de problèmes;La capacité d’analyser des informations liées à des problèmes afin de développer des solutions ou des options réalisables pour éliminer ou atténuer le problème.
+F.03;Sous-catégorie;Compétences techniques;Capacités développées qui se rapportent au côté pratique ou mécanique d'une activité, à l'application d'un ensemble de procédés techniques et au savoir-faire exigé.
+F.03.a;Groupe de similitude;Compétences techniques;
+F.03.a.01;Descripteur;Sélection des équipements et d'outils;La capacité de choisir entre deux ou plusieurs types d'outils, d'équipements ou de machines pour effectuer un travail.
+F.03.a.02;Descripteur;Maintenance préventive;La capacité d'effectuer l'entretien des équipements, des dispositifs, des bâtiments ou des machines afin de les maintenir en état de fonctionnement et de prévenir les dommages ou les pannes.
+F.03.a.03;Descripteur;Ajustage — montage;La capacité de régler, d'ajuster, d'installer et d'assembler des équipements, des machines, des pièces ou des câblages afin de les préparer pour leur fonctionnement et leur utilisation.
+F.03.a.04;Descripteur;Fonctionnement et contrôle;La capacité de manœuvrer et de contrôler le fonctionnement des équipements, des machines, des véhicules ou des systèmes.
+F.03.a.05;Descripteur;Surveillance du fonctionnement des équipements et de la machinerie;La capacité de surveiller des jauges, des cadrans, des écrans numériques ou d’autres indicateurs pour s’assurer qu'une machine ou une pièce d'équipement fonctionne conformément aux spécifications.
+F.03.a.06;Descripteur;Dépannage;La capacité de déterminer les causes des erreurs de fonctionnement des équipements, des machines et des systèmes technologiques et de décider comment résoudre ces problèmes.
+F.03.a.07;Descripteur;Réparer;La capacité de remplacer, de restaurer ou d'ajuster les composantes défectueuses et déficientes dans un équipement, une machine ou un système technique et de faire des tests au niveau des fonctions, du fonctionnement, de l'apparence et de la sécurité.
+F.03.a.08;Descripteur;Test de contrôle de la qualité;La capacité d'effectuer des tests ou des inspections de prototypes, de produits, de services ou de processus pour assurer leur qualité.
+F.03.a.09;Descripteur;Conception de produit;La capacité de concevoir et de développer des spécifications pour la construction d'objets, d’équipement, de machineries, de structures ou de systèmes d’ingénierie (excluant les logiciels et le matériel informatique).
+F.03.a.10;Descripteur;Production de systèmes numériques;La capacité de concevoir, développer, adapter ou intégrer des composants matériels, logiciels, applications, dispositifs électroniques ou technologies numériques tout en assurant la conformité aux normes et aux meilleures pratiques en cybersécurité.
+F.04;Sous-catégorie;Compétences en gestion de ressources;Capacités développées requises pour planifier, organiser, surveiller et contrôler l’affectation des ressources pour atteindre les objectifs.
+F.04.a;Groupe de similitude;Compétences en matière de gestion des ressources;
+F.04.a.01;Descripteur;Gestion des ressources financières;La capacité de planifier, d'organiser, de diriger, de contrôler ou de surveiller les ressources et les activités financières et de rendre compte de l'utilisation de ces ressources pour s'assurer qu'elle est conforme aux objectifs et aux buts.
+F.04.a.02;Descripteur;Gestion des ressources matérielles;La capacité de planifier et de gérer les achats, les inventaires, les entreposages, les transports, la distribution de produits ou de matériaux ou l’utilisation des équipements et des installations.
+F.04.a.03;Descripteur;Gestion des ressources humaines;La capacité de recruter, de former, de motiver, de développer et de diriger les employés, d'identifier les meilleures personnes pour les tâches à effectuer et d'établir leurs objectifs en relation avec les buts de l’organisation.
+F.04.b;Groupe de similitude;Compétences en matière de planification;
+F.04.b.05;Descripteur;Gestion du temps;La capacité de gérer son temps et celui d’autres personnes.
+F.04.c;Groupe de similitude;Suivi de performance;
+F.04.c.01;Descripteur;Suivi de performance;La capacité d’observer et de recueillir régulièrement des données ou des informations afin de suivre l’état des projets, programmes, produits, politiques, conditions des personnes, équipements, événements ou environnements, dans le but de repérer les enjeux émergents, les écarts ou les risques nécessitant une attention rapide ou une mesure corrective.
+F.04.d;Groupe de similitude;Compétences en matière de gestion du changement et de gestion de crise;
+F.05;Sous-catégorie;Compétences interpersonnelles;Capacité développées utilisées pour travailler avec d’autres personnes dans le but d’atteindre des objectifs.
+F.05.a;Groupe de similitude;Compétences interpersonnelles;
+F.05.a.01;Descripteur;Coordination;La capacité d’organiser des personnes ou des groupes en ajustant les activités par rapport à celles des autres afin qu’elles fonctionnent efficacement comme un tout.
+F.05.a.02;Descripteur;Instruire;La capacité d'enseigner aux autres des connaissances ou la manière de faire quelque chose.
+F.05.a.03;Descripteur;Négociation;La capacité de participer à la communication entre les parties, ou de la faciliter, afin de résoudre les différends et de parvenir à un accord mutuellement acceptable ou viable.
+F.05.a.04;Descripteur;Persuasion;La capacité de convaincre les autres personnes de changer d'idées, de croyances, d'intentions ou de comportements.
+F.05.a.05;Descripteur;Perception sociale;La capacité de prendre conscience des réactions des autres, de leur communication non verbale, des indices du langage corporel et de leurs sentiments, et de discerner les raisons qui sous-tendent leurs comportements.
+G;Catégorie;Connaissances;Ensemble organisé de principes et de pratiques utilisés pour l'exécution de tâches et d'activités dans un domaine particulier.
+G.01;Sous-catégorie;Administration et gestion;"
+Ensemble organisé de principes et de pratiques s'appliquant aux domaines de l’administration et de la gestion."
+G.01.a;Groupe de similitude;Administration et gestion;
+G.01.a.01;Descripteur;Comptabilité;Connaissance des concepts, des principes, des méthodes et des pratiques de budgétisation, de stockage, de suivi, de contrôle, d’analyse et de compte rendu des transactions financières.
+G.01.a.02;Descripteur;Gestion des affaires;Connaissance des concepts, des principes et des pratiques de gestion des opérations commerciales, tels que la planification stratégique, l'affectation des ressources, la gestion de la production et la coordination des personnes et des activités.
+G.01.a.03;Descripteur;Travail de bureau;Connaissance des concepts, des principes, des méthodes, des procédures et des pratiques administratives pour le fonctionnement des opérations quotidiennes de bureau.
+G.01.a.04;Descripteur;Finance;Connaissance des concepts, des principes, des méthodes et des pratiques liés aux opérations, aux systèmes et aux institutions financières.
+G.01.a.05;Descripteur;Ressources humaines et relations de travail;Connaissance des concepts, des principes, des procédures et des pratiques relatifs au recrutement, à la sélection, à l'embauche, aux politiques reliées à la formation, au déploiement, à la rémunération et aux avantages sociaux, aux relations et négociations de travail et aux systèmes d'information sur le personnel.
+G.01.a.06;Descripteur;Ventes et Marketing;Connaissance des concepts, des principes, des techniques, des pratiques et des outils permettant de déterminer le comportement et les besoins des consommateurs, de développer des opportunités commerciales et de promouvoir et de vendre des produits et des services.
+G.01.a.07;Descripteur;Services aux clients;Connaissance des concepts, des principes et des pratiques dans la prestation de services et de soutien pour satisfaire les exigences et les besoins des clients.
+G.02;Sous-catégorie;Communication;Ensemble organisé de principes et de pratiques s'appliquant aux domaines de la communication.
+G.02.a;Groupe de similitude;Communication;
+G.02.a.01;Descripteur;Communications et médias;Connaissance des concepts, des principes, des méthodes et des techniques de création, de production, de distribution ou de diffusion de communications écrites, sonores, audiovisuelles ou visuelles à un public ciblé.
+G.03;Sous-catégorie;Éducation;Ensemble organisé de principes et de pratiques s'appliquant aux domaines de l’éducation.
+G.03.a;Groupe de similitude;Éducation;
+G.03.a.01;Descripteur;Enseignement;Connaissance des concepts, des principes, des méthodes et des pratiques d'instruction des individus et des groupes, de la conception des programmes d'enseignement et de la mesure des résultats de l'apprentissage.
+G.03.a.02;Descripteur;Formation, mentorat et encadrement;Connaissance des concepts et des principes de l'apprentissage et de la préparation à l'apprentissage, ainsi que des méthodes permettant de guider, de conseiller, d'orienter et de soutenir les objectifs professionnels ou personnels des individus ou des groupes afin qu'ils acquièrent de l'expérience et améliorent leurs compétences.
+G.04;Sous-catégorie;Santé et bien-être;Ensemble organisé de principes et de pratiques s'appliquant aux domaines de la santé et du bien-être.
+G.04.a;Groupe de similitude;Santé et bien-être;
+G.04.a.01;Descripteur;Hospitalité;Connaissance des concepts, des principes, des techniques et des outils ou des équipements pour gérer des installations et fournir des services de restauration, d'hébergement ou de tourisme, en mettant l'accent sur l’expérience du client.
+G.04.a.02;Descripteur;Santé mentale;Connaissance des concepts, des principes, des méthodes et des procédures d'évaluation, de diagnostic, de traitement, de réadaptation, ou de conseil pour traiter les processus, les comportements et les troubles neurologiques et cognitifs ou pour maintenir une santé mentale et un bien-être équilibré.
+G.04.a.03;Descripteur;Services personnels;Connaissance des concepts, des principes, des techniques et des outils permettant de fournir des services de nature personnelle liés aux soins corporels, à la garde d'enfants et à d'autres services à domicile.
+G.04.a.04;Descripteur;Santé physique;Connaissance des concepts et des principes de l'anatomie humaine, des systèmes organiques, des sciences biomédicales, de la génétique et des procédures, des techniques et des outils nécessaires pour diagnostiquer et traiter les blessures et les maladies, pour rétablir et maintenir la santé physique par la prévention et le traitement.
+G.04.a.05;Descripteur;Récréation, loisirs et exercices physiques;Connaissance des concepts, des principes, des pratiques et de l'équipement pour l'exercice physique et pour la gestion et la prestation de programmes ou de services récréatifs, de loisirs ou de conditionnement physique.
+G.04.a.06;Descripteur;Vétérinaire et soins aux animaux;Connaissance des concepts, des principes, des pratiques, des techniques et des outils pour la prévention, les soins, le diagnostic et le traitement des maladies, des troubles et des blessures et le maintien du bien-être des animaux.
+G.05;Sous-catégorie;Droit, gouvernement et sécurité;Ensemble organisé de principes et de pratiques s'appliquant aux domaines du droit, du gouvernement et de la sécurité.
+G.05.a;Groupe de similitude;Droit, gouvernement et sécurité;
+G.05.a.02;Descripteur;Droit;Connaissance des concepts, des principes, des opérations et des processus des systèmes juridiques municipaux, provinciaux-territoriaux, fédéraux ou internationaux concernant l'établissement, la mise en œuvre et l'application des lois, des codes et des documents juridiques et des procédures judiciaires.
+G.05.a.03;Descripteur;Affaires publiques et relations gouvernementales;Connaissance des concepts, des principes, des processus et du fonctionnement des gouvernements et des systèmes politiques pour l'établissement et la mise en œuvre des politiques, des règlements et des législations.
+G.05.a.04;Descripteur;Sûreté et sécurité publique;Connaissance des concepts, des principes, des règlements, des procédures et des pratiques liés à la sûreté publique et aux opérations et systèmes de sûreté et de sécurité publique pour la protection des personnes, des données, des biens, des propriétés et des infrastructures.
+G.06;Sous-catégorie;Logistique, conception et évaluation;Ensemble organisé de principes et de pratiques s'appliquant aux domaines de la logistique, de la conception et de l’évaluation.
+G.06.a;Groupe de similitude;Logistique, conception et évaluation;
+G.06.a.01;Descripteur;Fabrication et production;Connaissance des concepts, des principes, des méthodes et des techniques de production et de transformation, incluant les processus manuels et mécaniques.
+G.06.a.02;Descripteur;Logistique;Connaissance des concepts, des principes, des infrastructures et des processus de planification, d’organisation et de coordination des activités afin d’assurer une gestion efficace des ressources et des services ainsi qu’un mouvement optimal des personnes, des animaux et des marchandises.
+G.06.a.03;Descripteur;Mesure de la performance;Connaissances des concepts, des principes, des méthodes, des pratiques et des stratégies de surveillance, de développement, de livraison et de la qualité des produits, des programmes ou des services.
+G.06.a.04;Descripteur;Conception technique;Connaissance des concepts, des principes, des méthodes, des techniques et des outils de conception technique impliqués dans la création et la production de plans, de bleus, de dessins ou de modèles techniques.
+G.07;Sous-catégorie;Ressources naturelles;Ensemble organisé de principes et de pratiques s'appliquant aux domaines des ressources naturelles.
+G.07.a;Groupe de similitude;Ressources naturelles;
+G.07.a.01;Descripteur;Agronomie et horticulture;Connaissance des concepts, des principes, des techniques, des matériaux et des équipements pour la plantation, la culture, la récolte, le stockage ou la conservation de plantes et de produits végétaux.
+G.07.a.02;Descripteur;Foresterie;Connaissance des concepts, des principes, des techniques, des matériaux et des équipements pour l’approvisionnement, le traitement, la gestion, la surveillance, la préservation et la conservation des ressources forestières.
+G.07.a.03;Descripteur;Ressources géologiques;Connaissance des concepts, des principes, des techniques, des matériaux et des équipements pour l’approvisionnement, le traitement, la gestion, la surveillance, la conservation ou la préservation des ressources naturelles telles que les minéraux, les métaux, le pétrole, le gaz naturel, le charbon et autres matériaux géologiques.
+G.07.a.04;Descripteur;Animaux d’élevage, de basse-cour et de faune sauvage;Connaissance des concepts, des principes, des techniques, des matériaux et des équipements utilisés pour l’approvisionnement, l’élevage, la pêche, la chasse, la gestion ou la surveillance du bétail, des animaux d’élevage et de la faune, afin de favoriser une utilisation durable des ressources animales et d’assurer la préservation de la biodiversité.
+G.07.a.05;Descripteur;Ressources aquatiques;Connaissance des concepts, des principes, des techniques, des matériaux et des équipements pour l'approvisionnement, le traitement, la gestion, la surveillance ou la préservation des ressources en eau, y compris les rivières, les lacs, les océans et les aquifères souterrains.
+G.08;Sous-catégorie;Sciences physiques;Ensemble organisé de principes et de pratiques s'appliquant aux domaines des sciences physiques.
+G.08.a;Groupe de similitude;Sciences physiques;
+G.08.a.01;Descripteur;Biologie;Connaissance des concepts et des principes des organismes vivants, notamment leur structure, fonction, croissance, origine, évolution, répartition et classification, leurs interdépendances et interactions entre eux et avec l'environnement, ainsi que les méthodes et techniques pour leur manipulation sûre et éthique.
+G.08.a.02;Descripteur;Chimie;Connaissance de la composition, de la structure et des propriétés des substances chimiques, y compris leurs interactions, transformations et utilisations, ainsi que les techniques de production, les facteurs de risque et les méthodes d'élimination.
+G.08.a.03;Descripteur;Géoscience;Connaissance des concepts, des principes et des méthodes pour analyser les matériaux de la Terre, les structures et les systèmes naturels afin de comprendre leur composition, leurs processus et leur évolution au fil du temps, ainsi que les interactions entre les terres, les océans et l’atmosphère.
+G.08.a.05;Descripteur;Physique;Connaissance des concepts, des principes, des propriétés et des lois fondamentales qui régissent l'espace, le temps, l'énergie et la matière, ainsi que le matériel et les méthodes permettant d'étudier et d'appliquer les interactions entre objets, notamment les atomes, particules et corps célestes.
+G.09;Sous-catégorie;Systèmes socio-économiques;Ensemble organisé de principes et de pratiques s'appliquant aux domaines socio-économiques.
+G.09.a;Groupe de similitude;Systèmes socio-économiques;
+G.09.a.01;Descripteur;Arts;Connaissance des concepts, des principes et des techniques d'expression artistique nécessaires à la création, la composition ou la production d’arts visuels, appliqués, littéraires ou de la scène.
+G.09.a.02;Descripteur;Économie;Connaissance des concepts et des principes de la production, la distribution et la consommation de biens et services et des méthodes d’analyse, y compris les techniques de simulation et de prévision.
+G.09.a.03;Descripteur;Sciences humaines;Connaissance des concepts, des principes et des méthodes permettant de comprendre les interactions humaines et les structures sociales, ainsi que les événements survenus à travers le temps et leurs effets sur les civilisations, les cultures et l'environnement.
+G.09.a.04;Descripteur;Bibliothèque, conservation et patrimoine;Connaissance des concepts, des principes, des techniques et des outils de classification, de stockage, de récupération, d'exposition, de gestion ou d'enregistrement de la documentation sur divers supports, des objets de musée ou des œuvres d'art.
+G.09.a.05;Descripteur;Théologie et philosophie;Connaissance des concepts et des principes des systèmes religieux et philosophiques et des questionnements fondamentaux sur l'existence, la raison, les valeurs, l'éthique, les modes de pensée, les coutumes, les pratiques et leur impact sur les individus, la culture humaine et la société.
+G.10;Sous-catégorie;Technologie, électricité, matériaux et mécanique;"
+Ensemble organisé de principes et de pratiques s'appliquant aux domaines de la technologie, de l’électricité, des matériaux et de la mécanique.
+"
+G.10.a;Groupe de similitude;La Technologie, électricité, matériaux et mécanique;
+G.10.a.01;Descripteur;Bâtiment et construction;Connaissance des concepts, des principes, des méthodes, des matériaux et des outils utilisés dans la construction, l'entretien et la réparation de maisons, de bâtiments ou d'infrastructures telles que les autoroutes et les routes.
+G.10.a.02;Descripteur;Informatique, technologie et systèmes d'information;Connaissance des concepts, des principes, des processus, des techniques et des outils pour les systèmes, les dispositifs et les produits technologiques et numériques, tels que le développement, l'assemblage, la programmation, l'utilisation, le dépannage ou la maintenance de matériel ou de logiciels.
+G.10.a.03;Descripteur;Électricité et électronique;Connaissance des concepts, des principes, des techniques et des outils appliqués au développement, à l'utilisation, la réparation et l'entretien des produits et des dispositifs électroniques et électriques.
+G.10.a.04;Descripteur;Mécanique et machines;Connaissance des pièces, des normes et du fonctionnement des machines, des véhicules, des équipements ou des outils et les techniques utilisées pour leur réparation ou entretien.
+G.10.a.05;Descripteur;Télécommunications;Connaissance des concepts, des principes, des processus, des techniques et des outils de la transmission d'informations par fil, radio, fibre optique ou autre système électromagnétique pour l'utilisation, la réparation, l'entretien, le contrôle ou l'exploitation des systèmes de télécommunications.
+G.10.a.06;Descripteur;Exploitation de véhicules, de machinerie et d'équipement;Connaissance des pièces et du fonctionnement des véhicules, de la machinerie ou de l'équipement ainsi que des techniques et des pratiques pour leur utilisation sécuritaire et efficace.
+G.11;Sous-catégorie;Connaissances fondamentales;Ensemble organisé de principes et de pratiques qui sont fondamentaux pour l'acquisition de nouvelles connaissances.
+G.11.a;Groupe de similitude;Connaissances fondamentales;
+G.11.a.01;Descripteur;Langues;Connaissance du vocabulaire, de la structure et des règles de grammaire, de l'orthographe et de la prononciation des mots dans l’une ou les deux langues officielles, les langues autochtones et les langues non officielles.
+G.11.a.02;Descripteur;Mathématiques;Connaissance des concepts, des principes, des méthodes et des applications de l'arithmétique, de l'algèbre, de la géométrie, de la trigonométrie, du calcul différentiel et intégral, des probabilités et des statistiques.
+J;Catégorie;Contexte de travail;Facteurs physiques, environnementaux et sociaux exerçant une influence sur la nature du travail.
+J.01;Sous-catégorie;Caractéristiques structurelles de l’emploi;Les composantes qui définissent le cadre structurel de l’emploi.
+J.01.a;Groupe de similitude;Caractère critique de la position;
+J.01.a.01;Descripteur;Conséquence des erreurs;L’impact sur les résultats d’une erreur difficilement rectifiable commise par un travailleur.
+J.01.a.02;Descripteur;Liberté décisionnelle;L'emploi permet à l'employé de prendre des décisions sans supervision.
+J.01.a.03;Descripteur;Fréquence de la prise de décisions;L’emploi requiert de l’employé qu'il prenne des décisions qui affectent d'autres personnes, les ressources financières ou l'image et la réputation de l'organisation.
+J.01.a.04;Descripteur;Incidence des décisions;L’impact des décisions prises par l’employé sur l’organisation ou ses collègues. Une décision s’entend comme une conclusion ou une résolution prise après réflexion.
+J.01.b;Groupe de similitude;Différents types de défis;
+J.01.b.01;Descripteur;Automatisation;L'emploi requiert le fonctionnement, la manipulation ou le maniement de systèmes, de processus ou de machines automatisés.
+J.01.b.02;Descripteur;Précision;L'emploi requiert de l'employé qu'il soit exact ou précis.
+J.01.b.03;Descripteur;Travail structuré par rapport au travail non structuré;La mesure dans laquelle le travail de l'employé est structuré, plutôt que de lui permettre de déterminer ses tâches, ses priorités et ses objectifs.
+J.01.b.04;Descripteur;Répétition des tâches;L'emploi requiert que les mêmes tâches soient répétées dans l'exécution du travail.
+J.01.c;Groupe de similitude;Rythme et calendrier;
+J.01.c.01;Descripteur;Rythme déterminé par la vitesse de fonctionnement de l’équipement;L'emploi requiert de suivre le rythme des équipements, des machines ou des ordinateurs. Il ne s'agit pas d'être occupé en permanence par le poste.
+J.01.c.02;Descripteur;Contraintes de temps;L'emploi requiert de travailler sous pression, de respecter un délai strict ou de tenir compte de priorités concurrentes.
+J.01.c.03;Descripteur;Type d’horaires de travail;Type d’horaire que l’emploi requiert généralement.
+J.01.c.04;Descripteur;Durée d’une semaine de travail;Le nombre d’heures de travail habituellement complétées par période de 7 jours.
+J.01.d;Groupe de similitude;Niveau de concurrence;
+J.01.e;Groupe de similitude;Travailler avec des ordinateurs;
+J.02;Sous-catégorie;Environnement physique de travail;L’environnement physique dans lequel le travailleur accomplit son travail.
+J.02.a;Groupe de similitude;Exposition aux risques du travail;
+J.02.a.04;Descripteur;Conditions dangereuses;L'emploi requiert d'être exposé à des conditions qui comportent des risques d'accidents comme l'électricité à haute tension, les matières inflammables ou les explosifs.
+J.02.a.05;Descripteur;Équipements, machineries et outils dangereux;L’emploi requiert de travailler à proximité ou avec de l’équipement, de la machinerie et des outils électriques portatifs qui constituent un risque d’accident ou de blessure.
+J.02.a.06;Descripteur;Hauteurs;L'emploi requiert de travailler dans des endroits élevés, tels que des poteaux, des échafaudages, des passerelles ou des échelles de plus de deux mètres de long.
+J.02.a.07;Descripteur;Radiation;L'emploi requiert d'être exposé à une radiation ionisante, telle que les radiographies ou une substance radioactive, ou à une radiation non ionisante, telle que les ondes radiophoniques, les rayons infrarouges et ultraviolets et la lumière visible, pouvant nuire à la santé.
+J.02.a.08;Descripteur;Espace étroit, positions contraignantes;L’emploi requiert de travailler dans un espace restreint nécessitant de se retrouver dans des positions inconfortables.
+J.02.a.09;Descripteur;Blessure cutanée;L'emploi requiert d'être exposé à des risques de brûlures, de coupures, de piqûres ou de morsures mineures.
+J.02.b;Groupe de similitude;Cadre de travail;
+J.02.b.01;Descripteur;Travailler dans un véhicule ou équipement clos;L’emploi requiert de travailler dans un véhicule ou un équipement fermé, tel qu’une voiture ou un habitacle d’équipements lourds.
+J.02.b.02;Descripteur;Travailler dans un véhicule ou équipement sans toit;L’emploi requiert de travailler dans un véhicule ou un équipement sans toit, tel qu’un tracteur.
+J.02.b.03;Descripteur;Travailler à l’intérieur dans un environnement contrôlé.;L’emploi requiert de travailler à l’intérieur d’un bâtiment où la température et l’humidité sont contrôlées.
+J.02.b.04;Descripteur;Travailler à l’intérieur dans un environnement non contrôlé;L’emploi requiert de travailler à l’intérieur d’un bâtiment où la température et le taux d’humidité ne sont pas contrôlés, tel qu’un entrepôt non chauffé.
+J.02.b.05;Descripteur;Travail extérieur, exposé aux conditions météorologiques;L’emploi requiert de travailler à l’extérieur et d’être soumis aux changements de température et aux fluctuations saisonnières.
+J.02.b.06;Descripteur;Travailler à l’extérieur, à l’abri des conditions météorologiques;L’emploi requiert de travailler à l’extérieur tout en étant protégé des changements de température et des fluctuations saisonnières par un endroit couvert, tel qu'une structure dotée d’un toit mais sans murs.
+J.02.b.07;Descripteur;Proximité physique;L’emploi requiert d’effectuer des tâches en se trouvant physiquement proche d’autres personnes.
+J.02.c;Groupe de similitude;Conditions environnementales;
+J.02.c.01;Descripteur;Agents biologiques;L'emploi requiert d'être exposé à des bactéries, des virus ou des champignons pouvant causer des maladies par contact direct ou indirect.
+J.02.c.02;Descripteur;Substances chimiques dangereuses;L'emploi requiert d'être exposé à des contaminants, tels que des polluants, des gaz ou des poussières, par inhalation, ingestion ou contact avec la peau.
+J.02.c.03;Descripteur;Vibrations;L'emploi requiert d'être exposé à des mouvements oscillants ou frémissants du corps pendant l'exécution des tâches.
+J.02.c.04;Descripteur;Sons et bruits;L'emploi requiert d'être exposé à des niveaux sonores et des bruits qui sont distrayants ou inconfortables, quel que soit l'équipement utilisé par les travailleurs.
+J.02.c.05;Descripteur;Éclairage extrême ou inadéquat;L’emploi requiert de travailler dans un endroit où l’éclairage est très brillant ou inapproprié.
+J.02.c.06;Descripteur;Températures extrêmes;L'emploi requiert d'être exposé à des températures très chaudes (plus de 32,2 °C) ou très froides (moins de 0 °C).
+J.02.d;Groupe de similitude;Équipement de sécurité requis;
+J.02.d.01;Descripteur;Équipement de sécurité spécialisé;L’emploi requiert de porter des équipements spécialisés de protection ou de sécurité, notamment des appareils respiratoires, un harnais de sécurité ou une tenue de protection complète ou de protection radiologique.
+J.02.d.02;Descripteur;Équipement de sécurité de base;L’emploi requiert de porter des vêtements protecteurs et des équipements de sécurité de base comme des chaussures de sécurité, des lunettes de protection, des gants, un casque de protection ou un gilet de sauvetage.
+J.03;Sous-catégorie;Exigences physiques;Les efforts ou les mouvements physiques requis par la profession pour effectuer le travail.
+J.03.a;Groupe de similitude;Positionnement du corps;
+J.03.a.01;Descripteur;Se pencher ou se tordre le corps;L’emploi requiert d’incliner le torse vers l’avant ou l’arrière, ou d'avoir le corps en torsion.
+J.03.a.02;Descripteur;Grimper;L’emploi requiert de monter et descendre des échelles, des chafaudages ou des poteaux.
+J.03.a.05;Descripteur;Manipuler manuellement du matériel;L’emploi requiert d’utiliser les mains pour tenir, contrôler ou sentir des objets, des outils ou des commandes (excluant la souris et le clavier).
+J.03.a.06;Descripteur;Garder ou rétablir son équilibre;L’emploi requiert de maintenir son corps en position stable ou de retrouver son équilibre.
+J.03.a.08;Descripteur;Faire des gestes répétitifs;L’emploi requiert de répéter les mêmes mouvements.
+J.03.a.09;Descripteur;Être assis;L’emploi requiert d'être dans une position où le poids du corps est supporté par le fessier.
+J.03.a.10;Descripteur;Rester debout;L’emploi requiert de demeurer en posture verticale où le poids du corps est soutenu par les pieds.
+J.03.a.11;Descripteur;Marcher et courir;L’emploi requiert de lever et de poser au sol chaque pied consécutivement à une certaine cadence.
+J.03.b;Groupe de similitude;Effort corporel;
+J.03.c;Groupe de similitude;Parler et voir;
+J.04;Sous-catégorie;Relations interpersonnelles;Les interactions avec d’autres personnes nécessaires à la réalisation du travail.
+J.04.a;Groupe de similitude;Interactions professionnelles;
+J.04.a.01;Descripteur;Situations conflictuelles;L'emploi requiert d'être confronté à des désaccords ou disputes avec ou entre des clients, des employés ou d'autres parties.
+J.04.a.02;Descripteur;Être en contact avec d’autres personnes;L’emploi requiert de communiquer avec d’autres personnes, face-à-face, par téléphone ou autrement, dans l’exécution des tâches.
+J.04.a.03;Descripteur;Coordonner ou diriger d’autres personnes;L'emploi requiert de guider ou d'orienter les collègues ou les subordonnés dans l'accomplissement des activités professionnelles.
+J.04.a.04;Descripteur;Traiter avec des clients de l’externe;L'emploi requiert de travailler avec des membres extérieurs à l'organisation, notamment des clients et le public.
+J.04.a.05;Descripteur;Travail en équipe ou en groupe;L’emploi requiert de travailler avec les autres en groupe ou en équipe.
+J.04.a.06;Descripteur;Traiter avec des gens au comportement physiquement agressif;L'emploi requiert d'être exposé à la possibilité de traiter avec des personnes ayant un comportement violent.
+J.04.a.07;Descripteur;Traiter avec des gens en colère ou au comportement déplaisant;L'emploi requiert d'être exposé à la possibilité de traiter avec des individus désagréables, furieux ou impolis.
+J.04.b;Groupe de similitude;Méthodes de communication;
+J.04.b.01;Descripteur;Utilisation de messagerie électronique;L’emploi requiert l'utilisation d’un appareil de communication électronique pour envoyer et recevoir des messages.
+J.04.b.02;Descripteur;Discussions en personne;L’emploi requiert de discuter en personne avec des individus ou des groupes.
+J.04.b.03;Descripteur;Communications écrites;L'emploi requiert de produire des communications écrites de nature créatives ou administratives.
+J.04.b.04;Descripteur;Parler en public;L'emploi requiert de prononcer des discours devant un public (un minimum de cinq personnes).
+J.04.b.05;Descripteur;Utilisation du téléphone;L'emploi requiert de communiquer avec d'autres personnes en utilisant un téléphone ou des radios portatives.
+J.04.c;Groupe de similitude;Responsabilités interpersonnelles;
+J.04.c.01;Descripteur;Porter la responsabilité des résultats des autres travailleurs;L’emploi requiert d’assumer la responsabilité du dénouement et des effets du travail des autres travailleurs.
+J.04.c.02;Descripteur;Porter la responsabilité relative à la santé et la sécurité d'autres personnes;L'emploi requiert de veiller à la santé, à la sécurité et à la sûreté d'autrui.
+K;Catégorie;Activités du travail;Types d’activités générales liées au travail.
+K.01;Sous-catégorie;Activités axées sur l’information;Les activités de gestion et de traitement d'information et de données qui sont nécessaires pour satisfaire aux exigences de l’emploi.
+K.01.a;Groupe de similitude;Recherche et réception d'informations relatives à l'emploi;
+K.01.a.01;Descripteur;Obtention d’information;Observer, recevoir ou obtenir de l’information de toutes sources pertinentes.
+K.01.a.02;Descripteur;Surveiller de processus, de matériels ou de systèmes;"Faire le suivi et examiner l’information issue de documents, d’événements ou de l’environnement afin de cerner ou d’évaluer les problèmes et progrès.
+Effectuer le suivi et examiner régulièrement des informations provenant de processus, de matériels, d'équipements, d'événements, d'environnements, de conditions des personnes, de projets, de produits, de programmes ou de politiques afin d’évaluer leur état, de suivre leur progression ou d’identifier des problèmes potentiels."
+K.01.a.06;Descripteur;Analyser des données ou de l’information;Déterminer les principes sous-jacents, les motifs à l’appui ou les faits en séparant l’information ou les données en parties distinctes.
+K.01.a.07;Descripteur;Développer des instructions techniques;Fournir des instructions détaillées, des dessins, des spécifications ou d'autres documents indiquant comment les appareils, les pièces, les équipements ou les structures doivent être fabriqués, construits, assemblés, modifiés, entretenus ou utilisés.
+K.01.a.08;Descripteur;Documenter et enregistrer des renseignements;Saisir, transcrire, consigner, enregistrer ou tenir à jour tout genre d’information sous forme écrite ou électronique.
+K.01.b;Groupe de similitude;Identifier et évaluer l'information pertinente pour l'emploi;
+K.01.b.01;Descripteur;Identification d’objets, d'actions et d'événements;Identifier des informations en les catégorisant, en reconnaissant les différences ou les similitudes et en détectant les changements dans les faits, les conditions ou les situations.
+K.01.b.02;Descripteur;Estimation des caractéristiques quantifiables;Estimer les coûts, ressources ou matériaux requis pour exécuter une activité professionnelle.
+K.01.b.03;Descripteur;"Inspection d’équipements, de structures ou de matériaux	";Observer ou tester l'état de l'équipement, des structures ou du matériel afin d'identifier tout défaut, anomalie, signe de dommage, d'usure ou de non-conformité et d'assurer l'efficacité opérationnelle.
+K.01.b.04;Descripteur;Traiter de l’information;Compiler, classer, tabuler, codifier ou vérifier des informations ou des données.
+K.02;Sous-catégorie;Activités axées sur la dimension physique;Les activités physiques qui sont effectuées, les équipements et véhicules qui sont manœuvrés ou toutes autres activités techniques accomplies pour satisfaire aux exigences de l’emploi.
+K.02.a;Groupe de similitude;Exécution d'activités de travail physique et manuel;
+K.02.a.01;Descripteur;Manier et manipuler des objets;Utiliser les mains ou des outils manuels ou électriques pour installer, fabriquer, entretenir, nettoyer, réparer, placer, déplacer ou manipuler des objets ou des matériaux.
+K.02.a.02;Descripteur;Manœuvrer des véhicules, appareils ou équipements mécaniques;Manœuvrer, naviguer ou conduire des véhicules ou des machines, comme un chariot élévateur à fourche, un véhicule de passagers, un aéronef ou un navire.
+K.02.a.04;Descripteur;Contrôler des machines et des processus;Utiliser des mécanismes ou l’activité physique pour contrôler le fonctionnement de machines (excluant les ordinateurs et les véhicules) ou processus.
+K.02.a.09;Descripteur;Effectuer des activités physiques;Exécuter des activités nécessitant un effort physique et l’utilisation des bras et des jambes ou le mouvement de l’ensemble du corps.
+K.02.b;Groupe de similitude;Exécution d'activités complexes et techniques;
+K.02.b.03;Descripteur;Entretien électronique;Entretenir, réparer, calibrer, régler, mettre au point ou tester des machines, des appareils et de l’équipement qui fonctionnent sur des principes électriques ou électroniques.
+K.02.b.05;Descripteur;Entretien mécanique;Entretenir, réparer, ajuster ou tester des machines, des appareils, des pièces mobiles et de l’équipement qui fonctionnent selon des principes mécaniques.
+K.03;Sous-catégorie;Activités axées sur les processus mentaux;Les activités de traitement, de planification, de résolution de problèmes et de prise de décisions qui sont nécessaires à la réalisation globale d’un travail.
+K.03.a;Groupe de similitude;Traitement de l'information et des données;
+K.03.a.01;Descripteur;Juger de la qualité;Déterminer la valeur, le mérite, l’importance ou la qualité de matériels, de produits, de services ou de personnes.
+K.03.a.02;Descripteur;Évaluer ;Évaluer de manière systématique les produits, les services, les processus, les programmes ou les politiques afin de déterminer leur efficacité, valeur, impact, performance ou conformité aux objectifs, normes ou règlements établis.
+K.03.b;Groupe de similitude;Raisonnement et prise de décision;
+K.03.b.01;Descripteur;Prendre des décisions;Choisir la meilleure option à être mise en œuvre en fonction de l’analyse des informations et de l’évaluation des résultats potentiels.
+K.03.b.02;Descripteur;Pensée créative;Générer des idées innovantes ou créatives pour développer ou concevoir de nouvelles applications, de nouveaux produits, y compris des contributions artistiques.
+K.03.b.03;Descripteur;"Élaborer des objectifs et formuler des stratégies	";Établir une vision, des objectifs et des buts à court, moyen ou long terme et déterminer des stratégies globales pour les atteindre.
+K.03.b.04;Descripteur;Acquérir et appliquer des connaissances;Acquérir et approfondir des connaissances théoriques et techniques pertinentes pour l'emploi et les mettre en pratique avec discernement selon le contexte.
+K.03.b.06;Descripteur;Gérer des ressources;Déterminer, acquérir, surveiller et contrôler des ressources en tout genre et superviser les dépenses monétaires qui y sont attachées.
+K.03.b.07;Descripteur;Planifier et organiser;Élaborer des objectifs précis et des plans pour établir l’ordre de priorité et organiser les tâches afin que le travail s’effectue.
+K.03.b.08;Descripteur;Établissement du calendrier du travail et des activités;Planifier des événements, des programmes et des activités, ainsi que le travail d’autres personnes.
+K.04;Sous-catégorie;Activités orientées vers les personnes;Les activités dont l’interaction sociale avec les autres est nécessaire pour satisfaire aux exigences de l’emploi.
+K.04.a;Groupe de similitude;Communiquer et interagir;
+K.04.a.01;Descripteur;Communiquer avec les collègues de travail;Partager ou fournir des informations ou des conseils à la direction, aux superviseurs, aux collègues et aux subalternes sur des sujets liés au travail.
+K.04.a.02;Descripteur;Coordonner le travail et les activités d’autres personnes;Réunir les membres d’un groupe pour qu’ils travaillent ensemble en vue d’accomplir des tâches.
+K.04.a.04;Descripteur;Interpréter l’information pour d’autres personnes;Traduire ou expliquer la signification de l’information ainsi que la façon dont elle peut être utilisée.
+K.04.a.06;Descripteur;Communiquer avec des gens de l’extérieur de l’organisation;Partager ou échanger de l’information avec des personnes externes à l’organisation et représenter celle-ci auprès des clients, du public, des gouvernements ou d’autres sources externes.
+K.04.a.07;Descripteur;Établir et maintenir des relations interpersonnelles;Établir des relations de travail respectueuses, constructives et axées sur la collaboration avec les autres et les maintenir au fil du temps.
+K.04.a.08;Descripteur;Vendre ou influencer d’autres personnes;Convaincre les autres d'acheter des biens ou des services, de changer d'avis ou d'agir autrement.
+K.04.a.09;Descripteur;Exécuter des tâches pour le public ou travailler directement avec lui;Travailler ou interagir directement avec le public ou se produire devant un public.
+K.04.a.12;Descripteur;Offrir du soutien et soins à d’autres personnes;Fournir une aide personnalisée, des soins médicaux, un soutien émotionnel ou d’autres soins aux collègues, clients ou patients.
+K.04.b;Groupe de similitude;Coordination, développement, gestion et conseil;
+K.04.b.01;Descripteur;Encadrer et former des personnes;Déterminer les besoins d’autres personnes en matière de perfectionnement, leur servir de mentor, les encadrer ou les aider à améliorer leurs connaissances ou compétences.
+K.04.b.02;Descripteur;Fournir des conseils et avis;Fournir des recommandations, des orientations ou des conseils dans son domaine d’expertise à la direction, aux groupes, aux parties prenantes, aux entreprises, aux professionnels et aux individus.
+K.04.b.03;Descripteur;Résoudre des conflits et négocier avec d’autres personnes;Traiter les plaintes, régler les différends, résoudre les griefs et les conflits ou négocier avec d’autres personnes.
+K.04.b.04;Descripteur;Superviser des subalternes;Fournir des conseils et des directives aux subalternes, incluant l'établissement de normes de rendement pour l'évaluation de performance.
+K.04.b.05;Descripteur;Développer une équipe;Encourager et renforcer la confiance et le respect mutuel ainsi que la coopération entre les membres de l’équipe.
+K.04.b.06;Descripteur;Former et enseigner;Déterminer les besoins d’autres personnes en matière d’éducation, élaborer des programmes d’études ou de formation ou développer le contenu des cours et les enseigner.
+K.04.c;Groupe de similitude;Exercer des activités administratives;
+K.04.c.01;Descripteur;Mener des activités de dotation;Recruter, interviewer, sélectionner et embaucher du personnel, promouvoir et retenir les employés, et veiller à ce que les ressources humaines soient affectées aux bons rôles avec les compétences requises.
