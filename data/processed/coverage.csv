@@ -1,0 +1,7 @@
+source_month,source_language,all_source_records,selected_records,external_records,direct_records,missing_education,missing_naics,missing_advertised_language,repeated_signature_records,invalid_salary_records,requirements_text_available
+2026-11,en,58935,10799,10641,158,10641,10641,10510,10104,0,False
+2026-11,fr,58935,10799,10641,158,10641,10641,10510,10104,0,False
+2026-10,en,59130,1050,896,154,896,896,801,279,0,False
+2026-10,fr,59130,1050,896,154,896,896,801,277,0,False
+2026-09,en,52368,890,727,163,727,727,555,86,0,False
+2026-09,fr,52368,890,727,163,727,727,555,65,0,False

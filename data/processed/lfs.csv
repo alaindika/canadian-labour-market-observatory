@@ -1,0 +1,1063 @@
+month,geography,indicator,value,unit,scalar_factor,adjustment,status,VECTOR,COORDINATE
+2022-01,Canada,Employment,19305.4,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2022-02,Canada,Employment,19629.0,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2022-03,Canada,Employment,19647.8,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2022-04,Canada,Employment,19709.7,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2022-05,Canada,Employment,19763.4,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2022-06,Canada,Employment,19750.8,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2022-07,Canada,Employment,19787.5,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2022-08,Canada,Employment,19781.2,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2022-09,Canada,Employment,19796.1,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2022-10,Canada,Employment,19882.8,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2022-11,Canada,Employment,19923.8,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2022-12,Canada,Employment,19998.5,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2023-01,Canada,Employment,20097.5,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2023-02,Canada,Employment,20143.3,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2023-03,Canada,Employment,20214.7,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2023-04,Canada,Employment,20242.1,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2023-05,Canada,Employment,20253.9,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2023-06,Canada,Employment,20325.1,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2023-07,Canada,Employment,20356.9,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2023-08,Canada,Employment,20423.7,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2023-09,Canada,Employment,20473.1,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2023-10,Canada,Employment,20501.8,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2023-11,Canada,Employment,20522.2,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2023-12,Canada,Employment,20530.6,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2024-01,Canada,Employment,20552.1,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2024-02,Canada,Employment,20593.8,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2024-03,Canada,Employment,20620.8,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2024-04,Canada,Employment,20674.9,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2024-05,Canada,Employment,20707.2,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2024-06,Canada,Employment,20708.1,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2024-07,Canada,Employment,20725.1,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2024-08,Canada,Employment,20760.4,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2024-09,Canada,Employment,20796.0,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2024-10,Canada,Employment,20804.9,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2024-11,Canada,Employment,20842.0,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2024-12,Canada,Employment,20934.7,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2025-01,Canada,Employment,20986.9,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2025-02,Canada,Employment,20985.5,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2025-03,Canada,Employment,20964.3,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2025-04,Canada,Employment,20966.7,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2025-05,Canada,Employment,20974.4,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2025-06,Canada,Employment,21040.7,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2025-07,Canada,Employment,21018.3,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2025-08,Canada,Employment,20956.6,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2025-09,Canada,Employment,21009.9,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2025-10,Canada,Employment,21083.6,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2025-11,Canada,Employment,21135.9,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2025-12,Canada,Employment,21146.0,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2026-01,Canada,Employment,21121.2,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2026-02,Canada,Employment,21037.3,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2026-03,Canada,Employment,21051.4,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2026-04,Canada,Employment,21033.7,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2026-05,Canada,Employment,21121.5,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2026-06,Canada,Employment,21139.7,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2026-07,Canada,Employment,21214.8,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2026-08,Canada,Employment,21173.1,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2026-09,Canada,Employment,21104.8,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2026-10,Canada,Employment,21100.1,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2026-11,Canada,Employment,21124.0,Persons in thousands,thousands,Seasonally adjusted,,v2062811,1.3.1.1.1.1
+2022-01,Canada,Employment rate,61.2,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2022-02,Canada,Employment rate,62.1,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2022-03,Canada,Employment rate,62.1,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2022-04,Canada,Employment rate,62.2,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2022-05,Canada,Employment rate,62.3,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2022-06,Canada,Employment rate,62.1,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2022-07,Canada,Employment rate,62.2,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2022-08,Canada,Employment rate,62.0,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2022-09,Canada,Employment rate,62.0,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2022-10,Canada,Employment rate,62.1,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2022-11,Canada,Employment rate,62.1,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2022-12,Canada,Employment rate,62.3,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2023-01,Canada,Employment rate,62.4,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2023-02,Canada,Employment rate,62.4,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2023-03,Canada,Employment rate,62.5,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2023-04,Canada,Employment rate,62.4,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2023-05,Canada,Employment rate,62.3,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2023-06,Canada,Employment rate,62.3,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2023-07,Canada,Employment rate,62.2,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2023-08,Canada,Employment rate,62.3,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2023-09,Canada,Employment rate,62.2,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2023-10,Canada,Employment rate,62.1,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2023-11,Canada,Employment rate,62.0,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2023-12,Canada,Employment rate,61.9,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2024-01,Canada,Employment rate,61.8,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2024-02,Canada,Employment rate,61.7,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2024-03,Canada,Employment rate,61.6,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2024-04,Canada,Employment rate,61.6,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2024-05,Canada,Employment rate,61.5,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2024-06,Canada,Employment rate,61.3,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2024-07,Canada,Employment rate,61.1,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2024-08,Canada,Employment rate,61.1,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2024-09,Canada,Employment rate,61.0,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2024-10,Canada,Employment rate,60.9,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2024-11,Canada,Employment rate,60.9,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2024-12,Canada,Employment rate,61.1,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2025-01,Canada,Employment rate,61.1,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2025-02,Canada,Employment rate,61.0,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2025-03,Canada,Employment rate,60.9,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2025-04,Canada,Employment rate,60.8,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2025-05,Canada,Employment rate,60.7,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2025-06,Canada,Employment rate,60.9,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2025-07,Canada,Employment rate,60.7,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2025-08,Canada,Employment rate,60.5,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2025-09,Canada,Employment rate,60.6,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2025-10,Canada,Employment rate,60.8,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2025-11,Canada,Employment rate,60.9,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2025-12,Canada,Employment rate,60.9,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2026-01,Canada,Employment rate,60.8,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2026-02,Canada,Employment rate,60.6,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2026-03,Canada,Employment rate,60.6,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2026-04,Canada,Employment rate,60.5,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2026-05,Canada,Employment rate,60.7,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2026-06,Canada,Employment rate,60.8,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2026-07,Canada,Employment rate,60.9,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2026-08,Canada,Employment rate,60.8,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2026-09,Canada,Employment rate,60.6,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2026-10,Canada,Employment rate,60.5,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2026-11,Canada,Employment rate,60.5,Percent,units,Seasonally adjusted,,v2062817,1.9.1.1.1.1
+2022-01,Canada,Full-time employment,15870.3,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2022-02,Canada,Full-time employment,16030.5,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2022-03,Canada,Full-time employment,16037.3,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2022-04,Canada,Full-time employment,16084.2,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2022-05,Canada,Full-time employment,16210.3,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2022-06,Canada,Full-time employment,16212.3,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2022-07,Canada,Full-time employment,16246.6,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2022-08,Canada,Full-time employment,16217.1,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2022-09,Canada,Full-time employment,16212.3,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2022-10,Canada,Full-time employment,16269.8,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2022-11,Canada,Full-time employment,16345.9,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2022-12,Canada,Full-time employment,16426.8,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2023-01,Canada,Full-time employment,16515.0,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2023-02,Canada,Full-time employment,16557.0,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2023-03,Canada,Full-time employment,16624.5,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2023-04,Canada,Full-time employment,16604.5,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2023-05,Canada,Full-time employment,16600.5,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2023-06,Canada,Full-time employment,16718.6,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2023-07,Canada,Full-time employment,16732.1,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2023-08,Canada,Full-time employment,16803.8,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2023-09,Canada,Full-time employment,16794.8,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2023-10,Canada,Full-time employment,16822.9,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2023-11,Canada,Full-time employment,16846.2,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2023-12,Canada,Full-time employment,16849.2,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2024-01,Canada,Full-time employment,16824.9,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2024-02,Canada,Full-time employment,16897.9,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2024-03,Canada,Full-time employment,16918.7,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2024-04,Canada,Full-time employment,16924.1,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2024-05,Canada,Full-time employment,16898.0,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2024-06,Canada,Full-time employment,16921.7,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2024-07,Canada,Full-time employment,16996.0,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2024-08,Canada,Full-time employment,16949.8,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2024-09,Canada,Full-time employment,17046.4,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2024-10,Canada,Full-time employment,17050.4,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2024-11,Canada,Full-time employment,17112.2,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2024-12,Canada,Full-time employment,17152.1,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2025-01,Canada,Full-time employment,17176.1,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2025-02,Canada,Full-time employment,17156.3,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2025-03,Canada,Full-time employment,17110.8,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2025-04,Canada,Full-time employment,17120.7,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2025-05,Canada,Full-time employment,17174.5,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2025-06,Canada,Full-time employment,17191.8,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2025-07,Canada,Full-time employment,17155.9,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2025-08,Canada,Full-time employment,17152.7,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2025-09,Canada,Full-time employment,17255.3,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2025-10,Canada,Full-time employment,17233.2,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2025-11,Canada,Full-time employment,17228.3,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2025-12,Canada,Full-time employment,17279.7,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2026-01,Canada,Full-time employment,17324.6,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2026-02,Canada,Full-time employment,17216.2,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2026-03,Canada,Full-time employment,17215.1,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2026-04,Canada,Full-time employment,17168.4,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2026-05,Canada,Full-time employment,17322.4,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2026-06,Canada,Full-time employment,17323.0,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2026-07,Canada,Full-time employment,17361.6,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2026-08,Canada,Full-time employment,17325.7,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2026-09,Canada,Full-time employment,17290.3,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2026-10,Canada,Full-time employment,17272.2,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2026-11,Canada,Full-time employment,17319.4,Persons in thousands,thousands,Seasonally adjusted,,v2062812,1.4.1.1.1.1
+2022-01,Canada,Labour force,20630.7,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2022-02,Canada,Labour force,20764.7,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2022-03,Canada,Labour force,20762.7,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2022-04,Canada,Labour force,20826.2,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2022-05,Canada,Labour force,20847.5,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2022-06,Canada,Labour force,20778.2,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2022-07,Canada,Labour force,20794.5,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2022-08,Canada,Labour force,20865.1,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2022-09,Canada,Labour force,20862.7,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2022-10,Canada,Labour force,20955.3,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2022-11,Canada,Labour force,20982.5,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2022-12,Canada,Labour force,21049.6,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2023-01,Canada,Labour force,21181.2,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2023-02,Canada,Labour force,21239.6,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2023-03,Canada,Labour force,21293.9,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2023-04,Canada,Labour force,21322.8,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2023-05,Canada,Labour force,21365.2,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2023-06,Canada,Labour force,21478.3,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2023-07,Canada,Labour force,21529.0,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2023-08,Canada,Labour force,21588.4,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2023-09,Canada,Labour force,21654.5,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2023-10,Canada,Labour force,21737.7,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2023-11,Canada,Labour force,21775.5,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2023-12,Canada,Labour force,21793.8,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2024-01,Canada,Labour force,21798.5,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2024-02,Canada,Labour force,21894.8,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2024-03,Canada,Labour force,21971.2,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2024-04,Canada,Labour force,22035.5,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2024-05,Canada,Labour force,22087.9,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2024-06,Canada,Labour force,22131.1,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2024-07,Canada,Labour force,22147.4,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2024-08,Canada,Labour force,22220.5,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2024-09,Canada,Labour force,22231.8,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2024-10,Canada,Labour force,22272.2,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2024-11,Canada,Labour force,22401.7,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2024-12,Canada,Labour force,22437.3,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2025-01,Canada,Labour force,22482.2,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2025-02,Canada,Labour force,22469.3,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2025-03,Canada,Labour force,22484.8,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2025-04,Canada,Labour force,22520.2,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2025-05,Canada,Labour force,22545.4,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2025-06,Canada,Labour force,22589.0,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2025-07,Canada,Labour force,22578.2,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2025-08,Canada,Labour force,22546.6,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2025-09,Canada,Labour force,22606.0,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2025-10,Canada,Labour force,22634.3,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2025-11,Canada,Labour force,22619.8,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2025-12,Canada,Labour force,22697.7,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2026-01,Canada,Labour force,22578.7,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2026-02,Canada,Labour force,22551.5,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2026-03,Canada,Labour force,22566.6,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2026-04,Canada,Labour force,22600.1,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2026-05,Canada,Labour force,22603.9,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2026-06,Canada,Labour force,22608.9,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2026-07,Canada,Labour force,22669.4,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2026-08,Canada,Labour force,22632.6,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2026-09,Canada,Labour force,22579.7,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2026-10,Canada,Labour force,22607.7,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2026-11,Canada,Labour force,22575.0,Persons in thousands,thousands,Seasonally adjusted,,v2062810,1.2.1.1.1.1
+2022-01,Canada,Part-time employment,3435.1,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2022-02,Canada,Part-time employment,3598.6,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2022-03,Canada,Part-time employment,3610.5,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2022-04,Canada,Part-time employment,3625.4,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2022-05,Canada,Part-time employment,3553.1,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2022-06,Canada,Part-time employment,3538.5,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2022-07,Canada,Part-time employment,3540.9,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2022-08,Canada,Part-time employment,3564.1,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2022-09,Canada,Part-time employment,3583.8,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2022-10,Canada,Part-time employment,3613.1,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2022-11,Canada,Part-time employment,3577.9,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2022-12,Canada,Part-time employment,3571.7,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2023-01,Canada,Part-time employment,3582.6,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2023-02,Canada,Part-time employment,3586.3,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2023-03,Canada,Part-time employment,3590.2,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2023-04,Canada,Part-time employment,3637.6,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2023-05,Canada,Part-time employment,3653.4,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2023-06,Canada,Part-time employment,3606.5,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2023-07,Canada,Part-time employment,3624.8,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2023-08,Canada,Part-time employment,3619.9,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2023-09,Canada,Part-time employment,3678.2,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2023-10,Canada,Part-time employment,3678.9,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2023-11,Canada,Part-time employment,3676.0,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2023-12,Canada,Part-time employment,3681.4,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2024-01,Canada,Part-time employment,3727.2,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2024-02,Canada,Part-time employment,3695.9,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2024-03,Canada,Part-time employment,3702.1,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2024-04,Canada,Part-time employment,3750.8,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2024-05,Canada,Part-time employment,3809.2,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2024-06,Canada,Part-time employment,3786.5,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2024-07,Canada,Part-time employment,3729.2,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2024-08,Canada,Part-time employment,3810.6,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2024-09,Canada,Part-time employment,3749.6,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2024-10,Canada,Part-time employment,3754.5,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2024-11,Canada,Part-time employment,3729.9,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2024-12,Canada,Part-time employment,3782.6,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2025-01,Canada,Part-time employment,3810.8,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2025-02,Canada,Part-time employment,3829.2,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2025-03,Canada,Part-time employment,3853.5,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2025-04,Canada,Part-time employment,3846.0,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2025-05,Canada,Part-time employment,3799.8,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2025-06,Canada,Part-time employment,3848.9,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2025-07,Canada,Part-time employment,3862.4,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2025-08,Canada,Part-time employment,3803.9,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2025-09,Canada,Part-time employment,3754.6,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2025-10,Canada,Part-time employment,3850.4,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2025-11,Canada,Part-time employment,3907.6,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2025-12,Canada,Part-time employment,3866.3,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2026-01,Canada,Part-time employment,3796.6,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2026-02,Canada,Part-time employment,3821.1,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2026-03,Canada,Part-time employment,3836.3,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2026-04,Canada,Part-time employment,3865.3,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2026-05,Canada,Part-time employment,3799.1,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2026-06,Canada,Part-time employment,3816.6,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2026-07,Canada,Part-time employment,3853.2,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2026-08,Canada,Part-time employment,3847.4,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2026-09,Canada,Part-time employment,3814.5,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2026-10,Canada,Part-time employment,3827.9,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2026-11,Canada,Part-time employment,3804.7,Persons in thousands,thousands,Seasonally adjusted,,v2062813,1.5.1.1.1.1
+2022-01,Canada,Participation rate,65.4,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2022-02,Canada,Participation rate,65.7,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2022-03,Canada,Participation rate,65.6,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2022-04,Canada,Participation rate,65.7,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2022-05,Canada,Participation rate,65.7,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2022-06,Canada,Participation rate,65.4,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2022-07,Canada,Participation rate,65.3,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2022-08,Canada,Participation rate,65.4,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2022-09,Canada,Participation rate,65.3,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2022-10,Canada,Participation rate,65.5,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2022-11,Canada,Participation rate,65.5,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2022-12,Canada,Participation rate,65.6,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2023-01,Canada,Participation rate,65.8,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2023-02,Canada,Participation rate,65.8,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2023-03,Canada,Participation rate,65.8,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2023-04,Canada,Participation rate,65.7,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2023-05,Canada,Participation rate,65.7,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2023-06,Canada,Participation rate,65.9,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2023-07,Canada,Participation rate,65.8,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2023-08,Canada,Participation rate,65.8,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2023-09,Canada,Participation rate,65.8,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2023-10,Canada,Participation rate,65.9,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2023-11,Canada,Participation rate,65.8,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2023-12,Canada,Participation rate,65.7,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2024-01,Canada,Participation rate,65.5,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2024-02,Canada,Participation rate,65.6,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2024-03,Canada,Participation rate,65.6,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2024-04,Canada,Participation rate,65.6,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2024-05,Canada,Participation rate,65.6,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2024-06,Canada,Participation rate,65.5,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2024-07,Canada,Participation rate,65.3,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2024-08,Canada,Participation rate,65.4,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2024-09,Canada,Participation rate,65.2,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2024-10,Canada,Participation rate,65.2,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2024-11,Canada,Participation rate,65.5,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2024-12,Canada,Participation rate,65.4,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2025-01,Canada,Participation rate,65.5,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2025-02,Canada,Participation rate,65.3,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2025-03,Canada,Participation rate,65.3,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2025-04,Canada,Participation rate,65.3,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2025-05,Canada,Participation rate,65.3,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2025-06,Canada,Participation rate,65.3,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2025-07,Canada,Participation rate,65.2,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2025-08,Canada,Participation rate,65.1,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2025-09,Canada,Participation rate,65.2,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2025-10,Canada,Participation rate,65.2,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2025-11,Canada,Participation rate,65.2,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2025-12,Canada,Participation rate,65.4,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2026-01,Canada,Participation rate,65.0,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2026-02,Canada,Participation rate,64.9,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2026-03,Canada,Participation rate,64.9,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2026-04,Canada,Participation rate,65.0,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2026-05,Canada,Participation rate,65.0,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2026-06,Canada,Participation rate,65.0,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2026-07,Canada,Participation rate,65.1,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2026-08,Canada,Participation rate,65.0,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2026-09,Canada,Participation rate,64.8,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2026-10,Canada,Participation rate,64.8,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2026-11,Canada,Participation rate,64.7,Percent,units,Seasonally adjusted,,v2062816,1.8.1.1.1.1
+2022-01,Canada,Population,31559.4,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2022-02,Canada,Population,31600.5,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2022-03,Canada,Population,31642.1,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2022-04,Canada,Population,31683.5,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2022-05,Canada,Population,31733.2,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2022-06,Canada,Population,31781.7,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2022-07,Canada,Population,31834.3,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2022-08,Canada,Population,31894.0,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2022-09,Canada,Population,31948.3,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2022-10,Canada,Population,32005.2,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2022-11,Canada,Population,32058.7,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2022-12,Canada,Population,32111.8,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2023-01,Canada,Population,32187.9,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2023-02,Canada,Population,32270.6,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2023-03,Canada,Population,32355.3,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2023-04,Canada,Population,32432.5,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2023-05,Canada,Population,32524.6,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2023-06,Canada,Population,32617.0,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2023-07,Canada,Population,32710.3,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2023-08,Canada,Population,32808.3,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2023-09,Canada,Population,32896.0,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2023-10,Canada,Population,32987.7,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2023-11,Canada,Population,33077.9,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2023-12,Canada,Population,33168.3,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2024-01,Canada,Population,33276.5,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2024-02,Canada,Population,33373.5,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2024-03,Canada,Population,33469.5,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2024-04,Canada,Population,33578.9,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2024-05,Canada,Population,33685.5,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2024-06,Canada,Population,33788.3,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2024-07,Canada,Population,33899.8,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2024-08,Canada,Population,33995.1,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2024-09,Canada,Population,34089.8,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2024-10,Canada,Population,34163.7,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2024-11,Canada,Population,34225.2,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2024-12,Canada,Population,34285.1,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2025-01,Canada,Population,34340.8,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2025-02,Canada,Population,34388.2,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2025-03,Canada,Population,34440.0,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2025-04,Canada,Population,34493.6,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2025-05,Canada,Population,34530.6,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2025-06,Canada,Population,34577.2,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2025-07,Canada,Population,34614.8,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2025-08,Canada,Population,34644.2,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2025-09,Canada,Population,34671.9,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2025-10,Canada,Population,34695.4,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2025-11,Canada,Population,34713.1,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2025-12,Canada,Population,34723.0,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2026-01,Canada,Population,34728.2,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2026-02,Canada,Population,34735.5,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2026-03,Canada,Population,34746.7,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2026-04,Canada,Population,34755.6,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2026-05,Canada,Population,34770.0,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2026-06,Canada,Population,34796.7,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2026-07,Canada,Population,34812.1,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2026-08,Canada,Population,34831.2,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2026-09,Canada,Population,34854.9,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2026-10,Canada,Population,34883.2,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2026-11,Canada,Population,34913.2,Persons in thousands,thousands,Seasonally adjusted,,v2062809,1.1.1.1.1.1
+2022-01,Canada,Unemployment,1325.4,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2022-02,Canada,Unemployment,1135.6,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2022-03,Canada,Unemployment,1114.9,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2022-04,Canada,Unemployment,1116.5,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2022-05,Canada,Unemployment,1084.2,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2022-06,Canada,Unemployment,1027.4,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2022-07,Canada,Unemployment,1007.1,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2022-08,Canada,Unemployment,1083.9,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2022-09,Canada,Unemployment,1066.6,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2022-10,Canada,Unemployment,1072.5,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2022-11,Canada,Unemployment,1058.7,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2022-12,Canada,Unemployment,1051.1,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2023-01,Canada,Unemployment,1083.7,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2023-02,Canada,Unemployment,1096.3,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2023-03,Canada,Unemployment,1079.2,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2023-04,Canada,Unemployment,1080.7,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2023-05,Canada,Unemployment,1111.3,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2023-06,Canada,Unemployment,1153.2,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2023-07,Canada,Unemployment,1172.2,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2023-08,Canada,Unemployment,1164.7,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2023-09,Canada,Unemployment,1181.4,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2023-10,Canada,Unemployment,1235.9,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2023-11,Canada,Unemployment,1253.3,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2023-12,Canada,Unemployment,1263.3,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2024-01,Canada,Unemployment,1246.4,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2024-02,Canada,Unemployment,1300.9,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2024-03,Canada,Unemployment,1350.4,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2024-04,Canada,Unemployment,1360.6,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2024-05,Canada,Unemployment,1380.7,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2024-06,Canada,Unemployment,1423.0,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2024-07,Canada,Unemployment,1422.2,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2024-08,Canada,Unemployment,1460.1,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2024-09,Canada,Unemployment,1435.9,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2024-10,Canada,Unemployment,1467.3,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2024-11,Canada,Unemployment,1559.7,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2024-12,Canada,Unemployment,1502.6,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2025-01,Canada,Unemployment,1495.3,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2025-02,Canada,Unemployment,1483.8,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2025-03,Canada,Unemployment,1520.6,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2025-04,Canada,Unemployment,1553.5,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2025-05,Canada,Unemployment,1571.0,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2025-06,Canada,Unemployment,1548.4,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2025-07,Canada,Unemployment,1559.9,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2025-08,Canada,Unemployment,1590.1,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2025-09,Canada,Unemployment,1596.1,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2025-10,Canada,Unemployment,1550.7,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2025-11,Canada,Unemployment,1483.9,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2025-12,Canada,Unemployment,1551.7,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2026-01,Canada,Unemployment,1457.5,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2026-02,Canada,Unemployment,1514.2,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2026-03,Canada,Unemployment,1515.2,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2026-04,Canada,Unemployment,1566.4,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2026-05,Canada,Unemployment,1482.4,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2026-06,Canada,Unemployment,1469.2,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2026-07,Canada,Unemployment,1454.7,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2026-08,Canada,Unemployment,1459.5,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2026-09,Canada,Unemployment,1474.9,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2026-10,Canada,Unemployment,1507.7,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2026-11,Canada,Unemployment,1451.0,Persons in thousands,thousands,Seasonally adjusted,,v2062814,1.6.1.1.1.1
+2022-01,Canada,Unemployment rate,6.4,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2022-02,Canada,Unemployment rate,5.5,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2022-03,Canada,Unemployment rate,5.4,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2022-04,Canada,Unemployment rate,5.4,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2022-05,Canada,Unemployment rate,5.2,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2022-06,Canada,Unemployment rate,4.9,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2022-07,Canada,Unemployment rate,4.8,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2022-08,Canada,Unemployment rate,5.2,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2022-09,Canada,Unemployment rate,5.1,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2022-10,Canada,Unemployment rate,5.1,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2022-11,Canada,Unemployment rate,5.0,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2022-12,Canada,Unemployment rate,5.0,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2023-01,Canada,Unemployment rate,5.1,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2023-02,Canada,Unemployment rate,5.2,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2023-03,Canada,Unemployment rate,5.1,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2023-04,Canada,Unemployment rate,5.1,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2023-05,Canada,Unemployment rate,5.2,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2023-06,Canada,Unemployment rate,5.4,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2023-07,Canada,Unemployment rate,5.4,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2023-08,Canada,Unemployment rate,5.4,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2023-09,Canada,Unemployment rate,5.5,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2023-10,Canada,Unemployment rate,5.7,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2023-11,Canada,Unemployment rate,5.8,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2023-12,Canada,Unemployment rate,5.8,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2024-01,Canada,Unemployment rate,5.7,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2024-02,Canada,Unemployment rate,5.9,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2024-03,Canada,Unemployment rate,6.1,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2024-04,Canada,Unemployment rate,6.2,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2024-05,Canada,Unemployment rate,6.3,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2024-06,Canada,Unemployment rate,6.4,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2024-07,Canada,Unemployment rate,6.4,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2024-08,Canada,Unemployment rate,6.6,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2024-09,Canada,Unemployment rate,6.5,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2024-10,Canada,Unemployment rate,6.6,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2024-11,Canada,Unemployment rate,7.0,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2024-12,Canada,Unemployment rate,6.7,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2025-01,Canada,Unemployment rate,6.7,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2025-02,Canada,Unemployment rate,6.6,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2025-03,Canada,Unemployment rate,6.8,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2025-04,Canada,Unemployment rate,6.9,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2025-05,Canada,Unemployment rate,7.0,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2025-06,Canada,Unemployment rate,6.9,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2025-07,Canada,Unemployment rate,6.9,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2025-08,Canada,Unemployment rate,7.1,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2025-09,Canada,Unemployment rate,7.1,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2025-10,Canada,Unemployment rate,6.9,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2025-11,Canada,Unemployment rate,6.6,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2025-12,Canada,Unemployment rate,6.8,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2026-01,Canada,Unemployment rate,6.5,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2026-02,Canada,Unemployment rate,6.7,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2026-03,Canada,Unemployment rate,6.7,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2026-04,Canada,Unemployment rate,6.9,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2026-05,Canada,Unemployment rate,6.6,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2026-06,Canada,Unemployment rate,6.5,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2026-07,Canada,Unemployment rate,6.4,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2026-08,Canada,Unemployment rate,6.4,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2026-09,Canada,Unemployment rate,6.5,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2026-10,Canada,Unemployment rate,6.7,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2026-11,Canada,Unemployment rate,6.4,Percent,units,Seasonally adjusted,,v2062815,1.7.1.1.1.1
+2022-01,Ontario,Employment,7552.3,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2022-02,Ontario,Employment,7737.9,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2022-03,Ontario,Employment,7753.1,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2022-04,Ontario,Employment,7784.2,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2022-05,Ontario,Employment,7791.0,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2022-06,Ontario,Employment,7773.1,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2022-07,Ontario,Employment,7788.2,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2022-08,Ontario,Employment,7772.8,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2022-09,Ontario,Employment,7751.2,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2022-10,Ontario,Employment,7804.3,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2022-11,Ontario,Employment,7819.5,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2022-12,Ontario,Employment,7864.0,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2023-01,Ontario,Employment,7900.4,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2023-02,Ontario,Employment,7932.1,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2023-03,Ontario,Employment,7961.7,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2023-04,Ontario,Employment,7992.2,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2023-05,Ontario,Employment,7981.3,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2023-06,Ontario,Employment,8029.9,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2023-07,Ontario,Employment,8037.7,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2023-08,Ontario,Employment,8052.4,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2023-09,Ontario,Employment,8067.1,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2023-10,Ontario,Employment,8055.4,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2023-11,Ontario,Employment,8063.9,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2023-12,Ontario,Employment,8038.2,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2024-01,Ontario,Employment,8051.0,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2024-02,Ontario,Employment,8054.6,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2024-03,Ontario,Employment,8092.5,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2024-04,Ontario,Employment,8114.1,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2024-05,Ontario,Employment,8152.5,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2024-06,Ontario,Employment,8155.4,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2024-07,Ontario,Employment,8175.1,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2024-08,Ontario,Employment,8170.3,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2024-09,Ontario,Employment,8203.1,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2024-10,Ontario,Employment,8180.2,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2024-11,Ontario,Employment,8172.9,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2024-12,Ontario,Employment,8210.0,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2025-01,Ontario,Employment,8234.2,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2025-02,Ontario,Employment,8245.7,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2025-03,Ontario,Employment,8221.6,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2025-04,Ontario,Employment,8193.6,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2025-05,Ontario,Employment,8198.1,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2025-06,Ontario,Employment,8208.3,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2025-07,Ontario,Employment,8216.3,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2025-08,Ontario,Employment,8190.3,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2025-09,Ontario,Employment,8200.2,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2025-10,Ontario,Employment,8252.5,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2025-11,Ontario,Employment,8256.4,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2025-12,Ontario,Employment,8274.5,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2026-01,Ontario,Employment,8208.0,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2026-02,Ontario,Employment,8211.3,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2026-03,Ontario,Employment,8205.5,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2026-04,Ontario,Employment,8247.9,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2026-05,Ontario,Employment,8289.7,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2026-06,Ontario,Employment,8273.0,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2026-07,Ontario,Employment,8324.6,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2026-08,Ontario,Employment,8306.5,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2026-09,Ontario,Employment,8286.5,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2026-10,Ontario,Employment,8277.9,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2026-11,Ontario,Employment,8265.2,Persons in thousands,thousands,Seasonally adjusted,,v2063945,7.3.1.1.1.1
+2022-01,Ontario,Employment rate,60.6,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2022-02,Ontario,Employment rate,62.0,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2022-03,Ontario,Employment rate,62.0,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2022-04,Ontario,Employment rate,62.2,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2022-05,Ontario,Employment rate,62.2,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2022-06,Ontario,Employment rate,61.9,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2022-07,Ontario,Employment rate,62.0,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2022-08,Ontario,Employment rate,61.7,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2022-09,Ontario,Employment rate,61.4,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2022-10,Ontario,Employment rate,61.7,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2022-11,Ontario,Employment rate,61.7,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2022-12,Ontario,Employment rate,62.0,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2023-01,Ontario,Employment rate,62.1,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2023-02,Ontario,Employment rate,62.2,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2023-03,Ontario,Employment rate,62.3,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2023-04,Ontario,Employment rate,62.3,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2023-05,Ontario,Employment rate,62.1,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2023-06,Ontario,Employment rate,62.3,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2023-07,Ontario,Employment rate,62.1,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2023-08,Ontario,Employment rate,62.0,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2023-09,Ontario,Employment rate,62.0,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2023-10,Ontario,Employment rate,61.7,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2023-11,Ontario,Employment rate,61.6,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2023-12,Ontario,Employment rate,61.2,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2024-01,Ontario,Employment rate,61.0,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2024-02,Ontario,Employment rate,60.9,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2024-03,Ontario,Employment rate,61.0,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2024-04,Ontario,Employment rate,60.9,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2024-05,Ontario,Employment rate,61.0,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2024-06,Ontario,Employment rate,60.8,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2024-07,Ontario,Employment rate,60.8,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2024-08,Ontario,Employment rate,60.6,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2024-09,Ontario,Employment rate,60.6,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2024-10,Ontario,Employment rate,60.3,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2024-11,Ontario,Employment rate,60.2,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2024-12,Ontario,Employment rate,60.3,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2025-01,Ontario,Employment rate,60.4,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2025-02,Ontario,Employment rate,60.4,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2025-03,Ontario,Employment rate,60.2,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2025-04,Ontario,Employment rate,59.9,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2025-05,Ontario,Employment rate,59.9,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2025-06,Ontario,Employment rate,59.9,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2025-07,Ontario,Employment rate,59.9,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2025-08,Ontario,Employment rate,59.7,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2025-09,Ontario,Employment rate,59.7,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2025-10,Ontario,Employment rate,60.1,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2025-11,Ontario,Employment rate,60.1,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2025-12,Ontario,Employment rate,60.2,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2026-01,Ontario,Employment rate,59.7,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2026-02,Ontario,Employment rate,59.7,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2026-03,Ontario,Employment rate,59.6,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2026-04,Ontario,Employment rate,59.9,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2026-05,Ontario,Employment rate,60.2,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2026-06,Ontario,Employment rate,60.1,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2026-07,Ontario,Employment rate,60.4,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2026-08,Ontario,Employment rate,60.2,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2026-09,Ontario,Employment rate,60.1,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2026-10,Ontario,Employment rate,59.9,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2026-11,Ontario,Employment rate,59.8,Percent,units,Seasonally adjusted,,v2063951,7.9.1.1.1.1
+2022-01,Ontario,Full-time employment,6277.9,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2022-02,Ontario,Full-time employment,6351.7,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2022-03,Ontario,Full-time employment,6370.2,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2022-04,Ontario,Full-time employment,6381.8,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2022-05,Ontario,Full-time employment,6420.4,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2022-06,Ontario,Full-time employment,6443.5,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2022-07,Ontario,Full-time employment,6427.2,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2022-08,Ontario,Full-time employment,6429.2,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2022-09,Ontario,Full-time employment,6424.4,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2022-10,Ontario,Full-time employment,6422.1,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2022-11,Ontario,Full-time employment,6488.3,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2022-12,Ontario,Full-time employment,6516.2,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2023-01,Ontario,Full-time employment,6559.8,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2023-02,Ontario,Full-time employment,6598.2,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2023-03,Ontario,Full-time employment,6610.9,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2023-04,Ontario,Full-time employment,6605.4,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2023-05,Ontario,Full-time employment,6584.8,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2023-06,Ontario,Full-time employment,6660.1,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2023-07,Ontario,Full-time employment,6647.7,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2023-08,Ontario,Full-time employment,6690.6,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2023-09,Ontario,Full-time employment,6680.6,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2023-10,Ontario,Full-time employment,6679.0,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2023-11,Ontario,Full-time employment,6668.7,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2023-12,Ontario,Full-time employment,6671.7,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2024-01,Ontario,Full-time employment,6629.6,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2024-02,Ontario,Full-time employment,6664.0,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2024-03,Ontario,Full-time employment,6674.3,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2024-04,Ontario,Full-time employment,6711.9,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2024-05,Ontario,Full-time employment,6703.8,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2024-06,Ontario,Full-time employment,6702.1,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2024-07,Ontario,Full-time employment,6759.1,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2024-08,Ontario,Full-time employment,6714.6,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2024-09,Ontario,Full-time employment,6756.1,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2024-10,Ontario,Full-time employment,6729.9,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2024-11,Ontario,Full-time employment,6732.3,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2024-12,Ontario,Full-time employment,6734.3,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2025-01,Ontario,Full-time employment,6784.0,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2025-02,Ontario,Full-time employment,6743.4,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2025-03,Ontario,Full-time employment,6717.3,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2025-04,Ontario,Full-time employment,6685.5,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2025-05,Ontario,Full-time employment,6708.8,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2025-06,Ontario,Full-time employment,6700.4,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2025-07,Ontario,Full-time employment,6726.9,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2025-08,Ontario,Full-time employment,6746.3,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2025-09,Ontario,Full-time employment,6797.4,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2025-10,Ontario,Full-time employment,6787.3,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2025-11,Ontario,Full-time employment,6778.4,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2025-12,Ontario,Full-time employment,6816.6,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2026-01,Ontario,Full-time employment,6782.3,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2026-02,Ontario,Full-time employment,6758.8,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2026-03,Ontario,Full-time employment,6771.2,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2026-04,Ontario,Full-time employment,6821.6,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2026-05,Ontario,Full-time employment,6862.1,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2026-06,Ontario,Full-time employment,6851.6,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2026-07,Ontario,Full-time employment,6838.4,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2026-08,Ontario,Full-time employment,6841.6,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2026-09,Ontario,Full-time employment,6831.8,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2026-10,Ontario,Full-time employment,6828.6,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2026-11,Ontario,Full-time employment,6835.0,Persons in thousands,thousands,Seasonally adjusted,,v2063946,7.4.1.1.1.1
+2022-01,Ontario,Labour force,8153.2,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2022-02,Ontario,Labour force,8201.6,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2022-03,Ontario,Labour force,8198.6,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2022-04,Ontario,Labour force,8243.0,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2022-05,Ontario,Labour force,8235.1,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2022-06,Ontario,Labour force,8194.4,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2022-07,Ontario,Labour force,8204.9,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2022-08,Ontario,Labour force,8216.5,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2022-09,Ontario,Labour force,8199.3,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2022-10,Ontario,Labour force,8255.8,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2022-11,Ontario,Labour force,8280.7,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2022-12,Ontario,Labour force,8303.1,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2023-01,Ontario,Labour force,8340.4,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2023-02,Ontario,Labour force,8363.5,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2023-03,Ontario,Labour force,8404.0,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2023-04,Ontario,Labour force,8414.4,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2023-05,Ontario,Labour force,8446.3,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2023-06,Ontario,Labour force,8507.2,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2023-07,Ontario,Labour force,8513.8,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2023-08,Ontario,Labour force,8544.1,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2023-09,Ontario,Labour force,8564.5,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2023-10,Ontario,Labour force,8584.3,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2023-11,Ontario,Labour force,8586.5,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2023-12,Ontario,Labour force,8571.7,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2024-01,Ontario,Labour force,8574.8,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2024-02,Ontario,Labour force,8625.0,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2024-03,Ontario,Labour force,8680.4,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2024-04,Ontario,Labour force,8701.5,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2024-05,Ontario,Labour force,8741.5,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2024-06,Ontario,Labour force,8769.2,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2024-07,Ontario,Labour force,8775.7,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2024-08,Ontario,Labour force,8806.4,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2024-09,Ontario,Labour force,8818.0,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2024-10,Ontario,Labour force,8804.0,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2024-11,Ontario,Labour force,8866.0,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2024-12,Ontario,Labour force,8876.4,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2025-01,Ontario,Labour force,8908.2,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2025-02,Ontario,Labour force,8901.8,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2025-03,Ontario,Labour force,8891.6,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2025-04,Ontario,Labour force,8884.1,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2025-05,Ontario,Labour force,8900.2,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2025-06,Ontario,Labour force,8899.2,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2025-07,Ontario,Labour force,8912.7,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2025-08,Ontario,Labour force,8876.1,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2025-09,Ontario,Labour force,8903.0,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2025-10,Ontario,Labour force,8928.3,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2025-11,Ontario,Labour force,8914.5,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2025-12,Ontario,Labour force,8988.9,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2026-01,Ontario,Labour force,8852.6,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2026-02,Ontario,Labour force,8883.7,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2026-03,Ontario,Labour force,8881.5,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2026-04,Ontario,Labour force,8920.8,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2026-05,Ontario,Labour force,8910.4,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2026-06,Ontario,Labour force,8893.5,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2026-07,Ontario,Labour force,8930.5,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2026-08,Ontario,Labour force,8917.4,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2026-09,Ontario,Labour force,8910.6,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2026-10,Ontario,Labour force,8926.2,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2026-11,Ontario,Labour force,8909.2,Persons in thousands,thousands,Seasonally adjusted,,v2063944,7.2.1.1.1.1
+2022-01,Ontario,Part-time employment,1274.4,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2022-02,Ontario,Part-time employment,1386.3,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2022-03,Ontario,Part-time employment,1382.9,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2022-04,Ontario,Part-time employment,1402.4,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2022-05,Ontario,Part-time employment,1370.6,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2022-06,Ontario,Part-time employment,1329.6,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2022-07,Ontario,Part-time employment,1360.9,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2022-08,Ontario,Part-time employment,1343.6,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2022-09,Ontario,Part-time employment,1326.8,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2022-10,Ontario,Part-time employment,1382.3,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2022-11,Ontario,Part-time employment,1331.2,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2022-12,Ontario,Part-time employment,1347.8,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2023-01,Ontario,Part-time employment,1340.7,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2023-02,Ontario,Part-time employment,1333.9,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2023-03,Ontario,Part-time employment,1350.8,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2023-04,Ontario,Part-time employment,1386.8,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2023-05,Ontario,Part-time employment,1396.4,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2023-06,Ontario,Part-time employment,1369.8,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2023-07,Ontario,Part-time employment,1390.0,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2023-08,Ontario,Part-time employment,1361.9,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2023-09,Ontario,Part-time employment,1386.5,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2023-10,Ontario,Part-time employment,1376.4,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2023-11,Ontario,Part-time employment,1395.2,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2023-12,Ontario,Part-time employment,1366.5,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2024-01,Ontario,Part-time employment,1421.4,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2024-02,Ontario,Part-time employment,1390.6,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2024-03,Ontario,Part-time employment,1418.3,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2024-04,Ontario,Part-time employment,1402.2,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2024-05,Ontario,Part-time employment,1448.8,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2024-06,Ontario,Part-time employment,1453.3,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2024-07,Ontario,Part-time employment,1416.0,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2024-08,Ontario,Part-time employment,1455.7,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2024-09,Ontario,Part-time employment,1447.1,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2024-10,Ontario,Part-time employment,1450.3,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2024-11,Ontario,Part-time employment,1440.7,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2024-12,Ontario,Part-time employment,1475.7,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2025-01,Ontario,Part-time employment,1450.2,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2025-02,Ontario,Part-time employment,1502.3,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2025-03,Ontario,Part-time employment,1504.3,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2025-04,Ontario,Part-time employment,1508.1,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2025-05,Ontario,Part-time employment,1489.3,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2025-06,Ontario,Part-time employment,1507.9,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2025-07,Ontario,Part-time employment,1489.4,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2025-08,Ontario,Part-time employment,1444.0,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2025-09,Ontario,Part-time employment,1402.8,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2025-10,Ontario,Part-time employment,1465.2,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2025-11,Ontario,Part-time employment,1478.0,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2025-12,Ontario,Part-time employment,1458.0,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2026-01,Ontario,Part-time employment,1425.7,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2026-02,Ontario,Part-time employment,1452.5,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2026-03,Ontario,Part-time employment,1434.3,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2026-04,Ontario,Part-time employment,1426.3,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2026-05,Ontario,Part-time employment,1427.5,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2026-06,Ontario,Part-time employment,1421.4,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2026-07,Ontario,Part-time employment,1486.1,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2026-08,Ontario,Part-time employment,1464.9,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2026-09,Ontario,Part-time employment,1454.7,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2026-10,Ontario,Part-time employment,1449.3,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2026-11,Ontario,Part-time employment,1430.2,Persons in thousands,thousands,Seasonally adjusted,,v2063947,7.5.1.1.1.1
+2022-01,Ontario,Participation rate,65.4,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2022-02,Ontario,Participation rate,65.7,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2022-03,Ontario,Participation rate,65.6,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2022-04,Ontario,Participation rate,65.9,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2022-05,Ontario,Participation rate,65.7,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2022-06,Ontario,Participation rate,65.3,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2022-07,Ontario,Participation rate,65.3,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2022-08,Ontario,Participation rate,65.2,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2022-09,Ontario,Participation rate,65.0,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2022-10,Ontario,Participation rate,65.3,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2022-11,Ontario,Participation rate,65.4,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2022-12,Ontario,Participation rate,65.4,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2023-01,Ontario,Participation rate,65.6,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2023-02,Ontario,Participation rate,65.6,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2023-03,Ontario,Participation rate,65.7,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2023-04,Ontario,Participation rate,65.6,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2023-05,Ontario,Participation rate,65.7,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2023-06,Ontario,Participation rate,66.0,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2023-07,Ontario,Participation rate,65.8,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2023-08,Ontario,Participation rate,65.8,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2023-09,Ontario,Participation rate,65.8,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2023-10,Ontario,Participation rate,65.7,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2023-11,Ontario,Participation rate,65.5,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2023-12,Ontario,Participation rate,65.2,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2024-01,Ontario,Participation rate,65.0,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2024-02,Ontario,Participation rate,65.2,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2024-03,Ontario,Participation rate,65.4,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2024-04,Ontario,Participation rate,65.3,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2024-05,Ontario,Participation rate,65.4,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2024-06,Ontario,Participation rate,65.4,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2024-07,Ontario,Participation rate,65.2,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2024-08,Ontario,Participation rate,65.3,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2024-09,Ontario,Participation rate,65.2,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2024-10,Ontario,Participation rate,64.9,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2024-11,Ontario,Participation rate,65.3,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2024-12,Ontario,Participation rate,65.2,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2025-01,Ontario,Participation rate,65.4,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2025-02,Ontario,Participation rate,65.2,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2025-03,Ontario,Participation rate,65.1,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2025-04,Ontario,Participation rate,64.9,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2025-05,Ontario,Participation rate,65.0,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2025-06,Ontario,Participation rate,64.9,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2025-07,Ontario,Participation rate,65.0,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2025-08,Ontario,Participation rate,64.7,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2025-09,Ontario,Participation rate,64.8,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2025-10,Ontario,Participation rate,65.0,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2025-11,Ontario,Participation rate,64.8,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2025-12,Ontario,Participation rate,65.4,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2026-01,Ontario,Participation rate,64.4,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2026-02,Ontario,Participation rate,64.6,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2026-03,Ontario,Participation rate,64.6,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2026-04,Ontario,Participation rate,64.8,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2026-05,Ontario,Participation rate,64.7,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2026-06,Ontario,Participation rate,64.6,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2026-07,Ontario,Participation rate,64.8,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2026-08,Ontario,Participation rate,64.7,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2026-09,Ontario,Participation rate,64.6,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2026-10,Ontario,Participation rate,64.6,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2026-11,Ontario,Participation rate,64.4,Percent,units,Seasonally adjusted,,v2063950,7.8.1.1.1.1
+2022-01,Ontario,Population,12465.0,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2022-02,Ontario,Population,12482.4,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2022-03,Ontario,Population,12497.9,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2022-04,Ontario,Population,12513.8,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2022-05,Ontario,Population,12531.4,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2022-06,Ontario,Population,12549.9,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2022-07,Ontario,Population,12570.4,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2022-08,Ontario,Population,12594.4,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2022-09,Ontario,Population,12617.5,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2022-10,Ontario,Population,12642.9,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2022-11,Ontario,Population,12666.6,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2022-12,Ontario,Population,12688.7,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2023-01,Ontario,Population,12719.0,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2023-02,Ontario,Population,12752.8,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2023-03,Ontario,Population,12787.3,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2023-04,Ontario,Population,12819.1,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2023-05,Ontario,Population,12857.2,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2023-06,Ontario,Population,12898.6,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2023-07,Ontario,Population,12938.4,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2023-08,Ontario,Population,12981.3,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2023-09,Ontario,Population,13019.3,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2023-10,Ontario,Population,13059.9,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2023-11,Ontario,Population,13100.3,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2023-12,Ontario,Population,13142.0,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2024-01,Ontario,Population,13188.9,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2024-02,Ontario,Population,13232.4,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2024-03,Ontario,Population,13273.7,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2024-04,Ontario,Population,13320.5,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2024-05,Ontario,Population,13364.3,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2024-06,Ontario,Population,13404.9,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2024-07,Ontario,Population,13450.2,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2024-08,Ontario,Population,13490.0,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2024-09,Ontario,Population,13526.8,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2024-10,Ontario,Population,13557.0,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2024-11,Ontario,Population,13581.4,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2024-12,Ontario,Population,13605.1,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2025-01,Ontario,Population,13627.1,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2025-02,Ontario,Population,13642.9,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2025-03,Ontario,Population,13662.2,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2025-04,Ontario,Population,13681.1,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2025-05,Ontario,Population,13692.6,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2025-06,Ontario,Population,13705.6,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2025-07,Ontario,Population,13715.2,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2025-08,Ontario,Population,13722.8,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2025-09,Ontario,Population,13732.8,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2025-10,Ontario,Population,13741.8,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2025-11,Ontario,Population,13748.5,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2025-12,Ontario,Population,13751.5,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2026-01,Ontario,Population,13751.2,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2026-02,Ontario,Population,13754.3,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2026-03,Ontario,Population,13758.5,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2026-04,Ontario,Population,13760.8,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2026-05,Ontario,Population,13766.3,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2026-06,Ontario,Population,13776.2,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2026-07,Ontario,Population,13783.6,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2026-08,Ontario,Population,13791.9,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2026-09,Ontario,Population,13798.4,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2026-10,Ontario,Population,13813.1,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2026-11,Ontario,Population,13826.8,Persons in thousands,thousands,Seasonally adjusted,,v2063943,7.1.1.1.1.1
+2022-01,Ontario,Unemployment,600.9,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2022-02,Ontario,Unemployment,463.7,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2022-03,Ontario,Unemployment,445.5,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2022-04,Ontario,Unemployment,458.8,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2022-05,Ontario,Unemployment,444.1,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2022-06,Ontario,Unemployment,421.3,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2022-07,Ontario,Unemployment,416.7,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2022-08,Ontario,Unemployment,443.8,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2022-09,Ontario,Unemployment,448.0,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2022-10,Ontario,Unemployment,451.5,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2022-11,Ontario,Unemployment,461.3,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2022-12,Ontario,Unemployment,439.0,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2023-01,Ontario,Unemployment,440.0,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2023-02,Ontario,Unemployment,431.3,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2023-03,Ontario,Unemployment,442.4,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2023-04,Ontario,Unemployment,422.3,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2023-05,Ontario,Unemployment,465.0,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2023-06,Ontario,Unemployment,477.3,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2023-07,Ontario,Unemployment,476.1,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2023-08,Ontario,Unemployment,491.6,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2023-09,Ontario,Unemployment,497.4,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2023-10,Ontario,Unemployment,529.0,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2023-11,Ontario,Unemployment,522.5,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2023-12,Ontario,Unemployment,533.5,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2024-01,Ontario,Unemployment,523.8,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2024-02,Ontario,Unemployment,570.4,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2024-03,Ontario,Unemployment,587.9,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2024-04,Ontario,Unemployment,587.4,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2024-05,Ontario,Unemployment,589.0,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2024-06,Ontario,Unemployment,613.8,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2024-07,Ontario,Unemployment,600.5,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2024-08,Ontario,Unemployment,636.1,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2024-09,Ontario,Unemployment,614.9,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2024-10,Ontario,Unemployment,623.9,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2024-11,Ontario,Unemployment,693.1,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2024-12,Ontario,Unemployment,666.4,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2025-01,Ontario,Unemployment,674.0,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2025-02,Ontario,Unemployment,656.1,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2025-03,Ontario,Unemployment,670.0,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2025-04,Ontario,Unemployment,690.5,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2025-05,Ontario,Unemployment,702.1,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2025-06,Ontario,Unemployment,690.9,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2025-07,Ontario,Unemployment,696.4,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2025-08,Ontario,Unemployment,685.9,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2025-09,Ontario,Unemployment,702.9,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2025-10,Ontario,Unemployment,675.8,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2025-11,Ontario,Unemployment,658.1,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2025-12,Ontario,Unemployment,714.3,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2026-01,Ontario,Unemployment,644.5,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2026-02,Ontario,Unemployment,672.4,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2026-03,Ontario,Unemployment,676.1,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2026-04,Ontario,Unemployment,672.9,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2026-05,Ontario,Unemployment,620.7,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2026-06,Ontario,Unemployment,620.5,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2026-07,Ontario,Unemployment,606.0,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2026-08,Ontario,Unemployment,610.9,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2026-09,Ontario,Unemployment,624.1,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2026-10,Ontario,Unemployment,648.4,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2026-11,Ontario,Unemployment,643.9,Persons in thousands,thousands,Seasonally adjusted,,v2063948,7.6.1.1.1.1
+2022-01,Ontario,Unemployment rate,7.4,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2022-02,Ontario,Unemployment rate,5.7,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2022-03,Ontario,Unemployment rate,5.4,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2022-04,Ontario,Unemployment rate,5.6,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2022-05,Ontario,Unemployment rate,5.4,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2022-06,Ontario,Unemployment rate,5.1,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2022-07,Ontario,Unemployment rate,5.1,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2022-08,Ontario,Unemployment rate,5.4,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2022-09,Ontario,Unemployment rate,5.5,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2022-10,Ontario,Unemployment rate,5.5,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2022-11,Ontario,Unemployment rate,5.6,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2022-12,Ontario,Unemployment rate,5.3,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2023-01,Ontario,Unemployment rate,5.3,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2023-02,Ontario,Unemployment rate,5.2,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2023-03,Ontario,Unemployment rate,5.3,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2023-04,Ontario,Unemployment rate,5.0,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2023-05,Ontario,Unemployment rate,5.5,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2023-06,Ontario,Unemployment rate,5.6,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2023-07,Ontario,Unemployment rate,5.6,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2023-08,Ontario,Unemployment rate,5.8,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2023-09,Ontario,Unemployment rate,5.8,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2023-10,Ontario,Unemployment rate,6.2,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2023-11,Ontario,Unemployment rate,6.1,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2023-12,Ontario,Unemployment rate,6.2,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2024-01,Ontario,Unemployment rate,6.1,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2024-02,Ontario,Unemployment rate,6.6,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2024-03,Ontario,Unemployment rate,6.8,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2024-04,Ontario,Unemployment rate,6.8,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2024-05,Ontario,Unemployment rate,6.7,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2024-06,Ontario,Unemployment rate,7.0,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2024-07,Ontario,Unemployment rate,6.8,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2024-08,Ontario,Unemployment rate,7.2,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2024-09,Ontario,Unemployment rate,7.0,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2024-10,Ontario,Unemployment rate,7.1,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2024-11,Ontario,Unemployment rate,7.8,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2024-12,Ontario,Unemployment rate,7.5,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2025-01,Ontario,Unemployment rate,7.6,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2025-02,Ontario,Unemployment rate,7.4,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2025-03,Ontario,Unemployment rate,7.5,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2025-04,Ontario,Unemployment rate,7.8,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2025-05,Ontario,Unemployment rate,7.9,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2025-06,Ontario,Unemployment rate,7.8,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2025-07,Ontario,Unemployment rate,7.8,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2025-08,Ontario,Unemployment rate,7.7,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2025-09,Ontario,Unemployment rate,7.9,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2025-10,Ontario,Unemployment rate,7.6,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2025-11,Ontario,Unemployment rate,7.4,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2025-12,Ontario,Unemployment rate,7.9,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2026-01,Ontario,Unemployment rate,7.3,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2026-02,Ontario,Unemployment rate,7.6,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2026-03,Ontario,Unemployment rate,7.6,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2026-04,Ontario,Unemployment rate,7.5,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2026-05,Ontario,Unemployment rate,7.0,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2026-06,Ontario,Unemployment rate,7.0,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2026-07,Ontario,Unemployment rate,6.8,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2026-08,Ontario,Unemployment rate,6.9,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2026-09,Ontario,Unemployment rate,7.0,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2026-10,Ontario,Unemployment rate,7.3,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
+2026-11,Ontario,Unemployment rate,7.2,Percent,units,Seasonally adjusted,,v2063949,7.7.1.1.1.1
