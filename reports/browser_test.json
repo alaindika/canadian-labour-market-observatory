@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "javascript_errors": [],
+  "external_requests": [],
+  "filter_counts_before": 10799,
+  "filter_counts_after": 40,
+  "checks": [
+    "offline render",
+    "month/NOC filtering",
+    "French heatmap toggle",
+    "desktop/mobile screenshots captured"
+  ]
+}

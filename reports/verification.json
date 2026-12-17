@@ -1,0 +1,69 @@
+{
+  "release": "0.2.0",
+  "data_verified_date": "2026-12-17",
+  "status": "PASS",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "tests": {
+    "tests": 41,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "database_rows": {
+    "postings": 25478,
+    "concepts": 244,
+    "ratings": 363,
+    "lfs": 1062,
+    "coverage": 6
+  },
+  "same_snapshot_rebuild_changes": [
+    {
+      "dataset": "postings",
+      "prior_snapshot_available": true,
+      "changes": 0
+    },
+    {
+      "dataset": "lfs",
+      "prior_snapshot_available": true,
+      "changes": 0
+    }
+  ],
+  "software_versions": {
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.0",
+    "plotly": "6.5.0",
+    "streamlit": "1.52.2",
+    "requests": "2.32.5",
+    "pytest": "9.0.2",
+    "reportlab": "4.4.10"
+  },
+  "browser": {
+    "status": "PASS",
+    "javascript_errors": [],
+    "external_requests": [],
+    "filter_counts_before": 10799,
+    "filter_counts_after": 40,
+    "checks": [
+      "offline render",
+      "month/NOC filtering",
+      "French heatmap toggle",
+      "desktop/mobile screenshots captured"
+    ]
+  },
+  "visual_review": "English/French PDF one-page renders and desktop/mobile HTML screenshots inspected",
+  "portable_extraction_test": "PASS: extracted release 0.2.0, 41 tests passed on Linux; no raw downloads or virtual environment bundled.",
+  "raw_replication_verification": "PASS",
+  "remote_ci_executed": false,
+  "published_repository": false,
+  "cloud_deployment": false,
+  "model_inference_performed": false,
+  "human_gold_annotation_performed": false,
+  "limitations": [
+    "Windows instructions provided; execution tested on Linux",
+    "No paid services or cloud provisioning",
+    "Raw full downloads excluded from portable archive; processed snapshots included"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "reference": "Official OaSIS 2025 definition-to-concept pairs; agent-prepared, not human-labelled",
+  "candidate_text": "English + French labels only, 33 skill concepts",
+  "limitations": [
+    "Not employer-text extraction accuracy",
+    "Not an independently human-adjudicated gold set",
+    "Single official pairing can penalize semantically similar alternatives",
+    "No tuned thresholds, no held-out generalization claim, no model inference"
+  ],
+  "scores": [
+    {
+      "method": "character_labels",
+      "language": "en",
+      "n": 33,
+      "hit_at_1": 0.30303030303030304,
+      "hit_at_3": 0.42424242424242425,
+      "mrr": 0.4111834155738266
+    },
+    {
+      "method": "character_labels",
+      "language": "fr",
+      "n": 33,
+      "hit_at_1": 0.30303030303030304,
+      "hit_at_3": 0.42424242424242425,
+      "mrr": 0.4041960628670115
+    },
+    {
+      "method": "word_labels",
+      "language": "en",
+      "n": 33,
+      "hit_at_1": 0.2727272727272727,
+      "hit_at_3": 0.36363636363636365,
+      "mrr": 0.33766233766233766
+    },
+    {
+      "method": "word_labels",
+      "language": "fr",
+      "n": 33,
+      "hit_at_1": 0.09090909090909091,
+      "hit_at_3": 0.18181818181818182,
+      "mrr": 0.1599049099049099
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "month": "2026-11",
+      "source_sha256": "2eec6cd90bba9469e9c0238b791d0fed60504964df794b3d7490c86ab69ee18a",
+      "raw_records": 10799,
+      "raw_distinct_signatures": 855,
+      "sql_distinct_signatures": 855
+    },
+    {
+      "month": "2026-10",
+      "source_sha256": "07751bcfd66148a419f96d354a2c595d2b7898d893c1b2604adfd47b0b42244f",
+      "raw_records": 1050,
+      "raw_distinct_signatures": 818,
+      "sql_distinct_signatures": 818
+    },
+    {
+      "month": "2026-09",
+      "source_sha256": "0952ffeea10eb20e9b794c1e695140cfb93529e58a88b0382d9d7b88f5eb548c",
+      "raw_records": 890,
+      "raw_distinct_signatures": 837,
+      "sql_distinct_signatures": 837
+    }
+  ],
+  "top10_sql_verified": true,
+  "uses_production_normalizer": false,
+  "conclusion": "Geographic replication observed directly in official source bytes and independently counted in SQL; not a unique vacancy estimate."
+}

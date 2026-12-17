@@ -1,0 +1,159 @@
+{
+  "sample_size": 154,
+  "seed": 42,
+  "sampling": "up to 20 unique original-title/NOC pairs per selected NOC from latest English edition",
+  "reference": "Publisher-provided NOC21 codes, silver labels; not independently verified",
+  "candidate_text": "Official OaSIS occupational labels EN+FR only",
+  "limitations": [
+    "Title-only retrieval misses duties",
+    "Publisher coding may be noisy",
+    "Not human gold accuracy",
+    "No generalization, deployment or extraction claim"
+  ],
+  "scores": [
+    {
+      "method": "character_labels",
+      "source_noc": "21211",
+      "n": 17,
+      "agreement_at_1": 0.0,
+      "coverage": 0.9411764705882353
+    },
+    {
+      "method": "character_labels",
+      "source_noc": "21220",
+      "n": 20,
+      "agreement_at_1": 0.3,
+      "coverage": 0.95
+    },
+    {
+      "method": "character_labels",
+      "source_noc": "21221",
+      "n": 20,
+      "agreement_at_1": 0.05,
+      "coverage": 0.95
+    },
+    {
+      "method": "character_labels",
+      "source_noc": "21222",
+      "n": 20,
+      "agreement_at_1": 0.15,
+      "coverage": 1.0
+    },
+    {
+      "method": "character_labels",
+      "source_noc": "21223",
+      "n": 10,
+      "agreement_at_1": 0.4,
+      "coverage": 0.9
+    },
+    {
+      "method": "character_labels",
+      "source_noc": "21230",
+      "n": 6,
+      "agreement_at_1": 0.0,
+      "coverage": 0.8333333333333334
+    },
+    {
+      "method": "character_labels",
+      "source_noc": "21231",
+      "n": 20,
+      "agreement_at_1": 0.45,
+      "coverage": 1.0
+    },
+    {
+      "method": "character_labels",
+      "source_noc": "21232",
+      "n": 20,
+      "agreement_at_1": 0.4,
+      "coverage": 1.0
+    },
+    {
+      "method": "character_labels",
+      "source_noc": "21233",
+      "n": 1,
+      "agreement_at_1": 0.0,
+      "coverage": 0.0
+    },
+    {
+      "method": "character_labels",
+      "source_noc": "21234",
+      "n": 20,
+      "agreement_at_1": 0.3,
+      "coverage": 0.95
+    },
+    {
+      "method": "word_labels",
+      "source_noc": "21211",
+      "n": 17,
+      "agreement_at_1": 0.5294117647058824,
+      "coverage": 0.6470588235294118
+    },
+    {
+      "method": "word_labels",
+      "source_noc": "21220",
+      "n": 20,
+      "agreement_at_1": 0.15,
+      "coverage": 0.5
+    },
+    {
+      "method": "word_labels",
+      "source_noc": "21221",
+      "n": 20,
+      "agreement_at_1": 0.25,
+      "coverage": 0.75
+    },
+    {
+      "method": "word_labels",
+      "source_noc": "21222",
+      "n": 20,
+      "agreement_at_1": 0.25,
+      "coverage": 0.25
+    },
+    {
+      "method": "word_labels",
+      "source_noc": "21223",
+      "n": 10,
+      "agreement_at_1": 0.1,
+      "coverage": 0.8
+    },
+    {
+      "method": "word_labels",
+      "source_noc": "21230",
+      "n": 6,
+      "agreement_at_1": 0.0,
+      "coverage": 0.3333333333333333
+    },
+    {
+      "method": "word_labels",
+      "source_noc": "21231",
+      "n": 20,
+      "agreement_at_1": 0.0,
+      "coverage": 0.25
+    },
+    {
+      "method": "word_labels",
+      "source_noc": "21232",
+      "n": 20,
+      "agreement_at_1": 0.35,
+      "coverage": 0.55
+    },
+    {
+      "method": "word_labels",
+      "source_noc": "21233",
+      "n": 1,
+      "agreement_at_1": 0.0,
+      "coverage": 0.0
+    },
+    {
+      "method": "word_labels",
+      "source_noc": "21234",
+      "n": 20,
+      "agreement_at_1": 0.0,
+      "coverage": 0.35
+    }
+  ],
+  "macro_agreement": {
+    "word_labels": 0.16294117647058823,
+    "character_labels": 0.205
+  }
+}

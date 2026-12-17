@@ -1,0 +1,309 @@
+method,source_month,record_id,title,source_noc,predicted_noc,reference_rank,top_score,has_lexical_evidence,split
+word_labels,2026-11,16021485,Big Data Engineer (PySpark   Spark   Kafka),21211,21211,1,0.3193360545358555,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16032213,Associate Consultant - Data & Analytics,21211,21211,1,0.3193360545358555,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16033534,,21211,,1,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16035397,Senior Data Engineer,21211,21211,1,0.3193360545358555,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16035909,Data Analyst,21211,21211,1,0.3193360545358555,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16045063,Solution Architect,21211,,1,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16046223,Spécialiste en intelligence artificielle (IA) et automatisation,21211,21231,6,0.2542322820354187,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16050073,Data & Integrations Analyst,21211,21211,1,0.3193360545358555,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16055300,Calgary Police Service - Analytical Technician,21211,,1,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16056222,AI Analyst,21211,,1,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16067299,AI and Innovation Coordinator,21211,21232,5,0.18622187345885524,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16068885,"Senior Data Support Engineer ? AWS, SQL & ETL",21211,21211,1,0.3193360545358555,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16080019,AI &amp; Construction Technology Analyst,21211,,1,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16082949,"Senior Consultant, Data Engineer",21211,21211,1,0.3193360545358555,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16082974,"Data Quality Engineer ? Snowflake, SQL, ETL Testing & Data Migration",21211,21211,1,0.3193360545358555,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16100738,Senior Databricks Data Engineer,21211,21211,1,0.3193360545358555,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16103279,Applied AI Engineer,21211,,1,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16022070,SAP SD OTC Consultant,21220,,2,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16023744,Analyste GIA (gestion des identités et des accès) (Sr.) - Ville de Québec,21220,21221,8,0.27133242345962827,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16024908,Conseiller en architecture de sécurité,21220,21222,5,0.23738863592221565,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16024979,Spécialiste Analyste en cybersécurité (ménaces et vulnérabilités),21220,21220,1,0.22567347286532646,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16037159,analyste GIA (gestion des identités et des accès) (Int.) Ville de Québec,21220,21221,8,0.27133242345962827,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16037170,Analyste GIA (gestion des identités et des accès) (Sr.) - Ville de Montréal et environ,21220,21221,8,0.23938534365524453,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16037177,analyste SOC (Int.) - Ville de Montréal et environ,21220,21232,7,0.24089459268842245,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16037900,Refractive Consultant,21220,,2,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16044311,Threat Prevention & Security Platforms Lead,21220,,2,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16053460,Showroom Consultant,21220,,2,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16058141,ServiceNow CMDB Consultant,21220,,2,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16066579,Systems &amp; Data Specialist,21220,21211,5,0.2258046896396606,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16069135,Senior Security Architect,21220,,2,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16070623,,21220,,2,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16073695,Eyewear Consultant,21220,,2,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16077455,Cybersecurity Incident Response Senior Analyst   Analyste sénior en réponse aux incidents de cybersécurité,21220,21220,1,0.44087701820072694,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16079186,Secure Infrastructure Analyst,21220,,2,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16079265,Information Security Analyst - Secure Projects,21220,21222,3,0.33047288057289176,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16085426,Cybersecurity Lead,21220,21220,1,0.333349517647673,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16087549,IT Security Analyst,21220,,2,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16010497,Senior Business Analyst &amp;ndash; Pension Transformation,21221,21221,1,0.2958391509996751,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16010865,CONSEILLÈRE OU CONSEILLER EN ARCHITECTURE D?AFFAIRES (NIVEAU EXPERT),21221,21222,5,0.2824761875464131,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16023622,Analyste Fonctionnel (Int.) - Ville de Montréal,21221,21223,6,0.32732073776883314,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16023707,Analyste BI (Sr.) - Ville de Québec,21221,21223,6,0.32732073776883314,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16023833,Analyste Fonctionnel (Int.) - Ville de Québec,21221,21223,6,0.32732073776883314,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16024890,Analyste fonctionnel,21221,,3,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16025257,Sales Systems Analyst,21221,21222,5,0.2824761875464131,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16028120,,21221,,3,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16029361,Program Analyst,21221,,3,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16031772,analyste fonctionnel (Sr.) - Ville de Montréal et environ,21221,21232,8,0.24089459268842245,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16031775,analyste BI (Int.) - Ville de Montréal,21221,21223,6,0.32732073776883314,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16037207,Records and Information Analyst,21221,21222,8,0.2743200101396186,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16037209,Business &amp; Data Analyst,21221,21221,1,0.22488199606502837,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16044592,Sr. Business Systems Analyst (Payments),21221,21221,1,0.22488199606502837,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16045052,Analytics Analyst,21221,,3,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16055253,Maintenance Operations Analyst,21221,,3,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16060312,CONSEILLÈRE OU CONSEILLER EN ARCHITECTURE DES TECHNOLOGIES DE L?INFORMATION,21221,21222,2,0.328316915408455,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16063953,Developer - Digital and Business Solutions,21221,21221,1,0.24557113056067217,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16079937,Business Analyst - Healthcare (Future Opportunities),21221,21221,1,0.2958391509996751,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16083033,Information Management Advisor,21221,21222,4,0.33047288057289176,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16017356,RQ6 - Systems Testing QA Specialist - Senior,21222,21222,1,0.2824761875464131,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16017486,Mortgage Fulfillment Specialist-Remote,21222,,4,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16020974,Senior Proposal Specialist,21222,,4,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16020975,Campus Store Purchasing Specialist,21222,,4,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16022108,Music Producer - Audio Specialist,21222,,4,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16025973,Tier 2 I.T. Administrator,21222,,4,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16026064,Work From Home Sales Consultant,21222,,4,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16027702,Analyste d?affaires,21222,,4,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16038222,RQ9 - Systems Testing QA Specialist - Intermediate,21222,21222,1,0.2824761875464131,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16044472,Procurement Supply Chain - Logistics Specialist,21222,,4,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16045100,Calgary Police Service - Management Systems Analyst,21222,21222,1,0.2824761875464131,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16047697,RQ5 - Systems Testing QA Specialist - Senior,21222,21222,1,0.2824761875464131,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16053042,Analyste en informatique ? Livraison de projets TI ? Poste remplaçant,21222,21222,1,0.5180274023500379,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16060297,AI Evaluation Expert - Rubric Specialist,21222,,4,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16070383,Overnight Call Centre Specialist,21222,,4,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16080697,Pre Owned Sales Consultant,21222,,4,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16082988,Senior Payroll Specialist - Canada,21222,,4,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16083625,"Program Specialist, Math & Science - Secondary (7-12)",21222,,4,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16085971,IT Application Analyst,21222,,4,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16095807,"Remote E-commerce Specialist (Shopify, WooCommerce)",21222,,4,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16026094,Analyste données stratégiques et dossier réussite à la Direction des études,21223,21220,4,0.1919362790340251,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16028990,Snowflake Data Engineer,21223,21211,2,0.3193360545358555,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16031517,,21223,,5,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16032849,Senior Data Management and Configuration Management Specialist,21223,21211,2,0.2510730525610664,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16034739,Database Analyst,21223,21223,1,0.2968820165301902,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16035904,"Operations Support - Analytics, BCI",21223,,5,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16043665,"Conseillère, conseiller en architecture et valorisation des données - P-41",21223,21221,5,0.17849520201598046,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16046982,Analyste en données statistiques,21223,21222,3,0.21211717045614334,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16066651,Senior Data Engineer - Microsoft Fabric,21223,21211,2,0.3193360545358555,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16102900,Data Engineer,21223,21211,2,0.3193360545358555,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16036530,IT Analyst ? Developer,21230,,6,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16052297,IT Analyst ? QA Developer,21230,,6,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16058742,,21230,,6,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16065524,Technicienne-analyste ou technicien-analyste en informatique (programmeur-analyste .net - dynamics 365),21230,21222,7,0.5460928914745603,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16071056,Lead Programmer Analyst,21230,,6,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16100712,IT Systems Developer Analyst,21230,21222,2,0.2824761875464131,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16011156,Marketing Cloud Solution Architect (Remote),21231,,7,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16011158,Salesforce Industries Cloud Architect (Remote - $00 - $00 Yearly Salary,21231,,7,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16020960,Full Stack Engineer - Cloud & DevOps - (Remote),21231,,7,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16023544,Estimating Administrator,21231,,7,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16023638,Full Time Administrator,21231,,7,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16024851,Conseiller en architecture organique,21231,21222,2,0.2824761875464131,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16027387,Validation Engineer,21231,,7,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16040733,Software Engineer II,21231,21232,2,0.23694354254021024,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16041031,Senior Devops Engineer,21231,,7,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16043811,"Conseillère, conseiller en architecture de solution - P-40",21231,21222,3,0.23738863592221565,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16049642,L3 Network  Linux Systems Engineer,21231,21222,7,0.2824761875464131,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16053936,Senior DevOps Engineer,21231,,7,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16054608,Cloud Controls Engineer,21231,,7,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16060898,Locate Administrator,21231,,7,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16070951,HR Administrator,21231,,7,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16078357,Bodyshop Administrator - Surrey,21231,,7,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16085821,Principal Technical Architect,21231,,7,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16097324,RQ0 - DevOPS Cloud Engineer - Senior,21231,,7,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16102574,PeopleSoft Administrator,21231,,7,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16104055,Senior Software Engineer (Computer Services Officer 4),21231,21230,3,0.18576534283593776,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16024888,Programmeur,21232,,8,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16025318,"Software Developer ((React, TypeScript, Node NPM & AI Coding Tools)",21232,21232,1,0.23694354254021024,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16027140,Amazon Connect Developer,21232,,8,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16032274,Software Developer - ETL,21232,21232,1,0.23694354254021024,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16035457,SAP ABAP Developer - SAP Technical Services,21232,,8,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16054614,Production   Application Support Engineer (Level 3 4),21232,,8,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16059604,RQ4 - Software Developer - CRM - Senior,21232,21232,1,0.23694354254021024,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16059626,Oracle DBA & Application Support Engineer,21232,,8,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16060677,Senior Manager Cross Process Integration,21232,,8,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16060686,AI Deployment &amp; Enablement Manager,21232,,8,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16062591,Application Delivery Lead (CLA) - Fraud Management,21232,,8,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16063499,AI Infrastructure System Engineering - Team Lead,21232,21221,8,0.2958391509996751,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16063500,Senior System Administrator - CSE Opportunity,21232,21221,8,0.2958391509996751,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16068894,RQ5 - Software Developer - CRM - Senior,21232,21232,1,0.23694354254021024,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16072776,Senior Software Developer,21232,21232,1,0.23694354254021024,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16072823,"Full Stack Developer - Web, Applications, Cloud",21232,21233,10,0.5748147691973261,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16072824,Développeur(se) logiciel.NET .NET Software Developer,21232,21231,2,0.30763644658075484,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16077858,"Sr. Director, Digital Technology Commercial Transformation",21232,,8,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16085052,"Senior Software Developer - Pickering, ON",21232,21232,1,0.23694354254021024,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16089400,"Remote Software Developer (VS Code, GitHub, GitLab)",21232,21232,1,0.23694354254021024,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16075987,,21233,,9,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16022127,Social Media Strategist - DTC eCommerce,21234,,10,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16025333,"Fractional CFO, DTC   Subscription Ecommerce",21234,,10,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16025349,"Fractional CFO, DTC Ecommerce Brand ($50M+)",21234,,10,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16025351,"Fractional CFO, DTC Ecommerce Brand",21234,,10,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16027390,,21234,,10,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16033434,"Head of Retention & CX, DTC Ecommerce",21234,,10,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16036506,FullStack Engineer,21234,,10,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16037201,Plugin + Chrome Extension Developer,21234,,10,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16039631,Développeur PHP Laravel Senior,21234,,10,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16039931,WordPress & Web Application Developer,21234,21233,2,0.5748147691973261,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16041614,Front End Web Developer,21234,21233,2,0.5748147691973261,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16044471,"Senior Backend Engineer ? Java, Kotlin, Springboot, Node.JS",21234,,10,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16051549,Front End Engineer,21234,,10,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16051552,Backend Engineer,21234,,10,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16053933,Full Stack Software Developer,21234,21232,10,0.23694354254021024,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16068582,Web Software Developer - 24-month Term,21234,21233,2,0.4064554212256095,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16073768,WordPress   WooCommerce & Shopify Web Developer,21234,21233,2,0.5748147691973261,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16075914,Stagiaire en développement informatique,21234,21222,10,0.4347471924290037,True,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16087640,Analyse développeur intégrateur Odoo,21234,,10,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+word_labels,2026-11,16101090,Virtual Design and Construction Coordinator,21234,21232,2,0.18622187345885524,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16021485,Big Data Engineer (PySpark   Spark   Kafka),21211,21231,2,0.23446894185943576,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16032213,Associate Consultant - Data & Analytics,21211,21223,2,0.4430461742656038,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16033534,,21211,,1,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16035397,Senior Data Engineer,21211,21231,2,0.2587200440339352,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16035909,Data Analyst,21211,21223,2,0.6656901791996964,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16045063,Solution Architect,21211,21222,5,0.1747568433035144,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16046223,Spécialiste en intelligence artificielle (IA) et automatisation,21211,21222,5,0.569763250591042,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16050073,Data & Integrations Analyst,21211,21223,3,0.5615760421565436,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16055300,Calgary Police Service - Analytical Technician,21211,21223,10,0.45799419894932225,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16056222,AI Analyst,21211,21223,8,0.7025799458132815,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16067299,AI and Innovation Coordinator,21211,21222,9,0.21877012050713335,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16068885,"Senior Data Support Engineer ? AWS, SQL & ETL",21211,21231,2,0.26225916261471865,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16080019,AI &amp; Construction Technology Analyst,21211,21223,9,0.5392011486846496,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16082949,"Senior Consultant, Data Engineer",21211,21231,2,0.2827038757209813,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16082974,"Data Quality Engineer ? Snowflake, SQL, ETL Testing & Data Migration",21211,21231,2,0.1750323336761387,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16100738,Senior Databricks Data Engineer,21211,21231,3,0.2130467481191008,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16103279,Applied AI Engineer,21211,21231,5,0.2717403218842498,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16022070,SAP SD OTC Consultant,21220,21233,6,0.19595484331296065,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16023744,Analyste GIA (gestion des identités et des accès) (Sr.) - Ville de Québec,21220,21223,8,0.470384359796167,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16024908,Conseiller en architecture de sécurité,21220,21220,1,0.42751530730343534,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16024979,Spécialiste Analyste en cybersécurité (ménaces et vulnérabilités),21220,21220,1,0.7622622777273582,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16037159,analyste GIA (gestion des identités et des accès) (Int.) Ville de Québec,21220,21223,8,0.470384359796167,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16037170,Analyste GIA (gestion des identités et des accès) (Sr.) - Ville de Montréal et environ,21220,21223,9,0.43707255188382454,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16037177,analyste SOC (Int.) - Ville de Montréal et environ,21220,21223,7,0.635556489480013,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16037900,Refractive Consultant,21220,21233,6,0.19595484331296065,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16044311,Threat Prevention & Security Platforms Lead,21220,21220,1,0.38751820948024035,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16053460,Showroom Consultant,21220,21233,6,0.19595484331296065,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16058141,ServiceNow CMDB Consultant,21220,21233,7,0.20897156537845443,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16066579,Systems &amp; Data Specialist,21220,21221,3,0.605238926945228,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16069135,Senior Security Architect,21220,21220,1,0.4989612457681997,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16070623,,21220,,2,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16073695,Eyewear Consultant,21220,21233,6,0.19595484331296065,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16077455,Cybersecurity Incident Response Senior Analyst   Analyste sénior en réponse aux incidents de cybersécurité,21220,21220,1,0.6528483089493656,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16079186,Secure Infrastructure Analyst,21220,21223,2,0.4786980399967717,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16079265,Information Security Analyst - Secure Projects,21220,21222,2,0.36887027264962224,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16085426,Cybersecurity Lead,21220,21220,1,0.782697004550514,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16087549,IT Security Analyst,21220,21223,2,0.46301155689527645,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16010497,Senior Business Analyst &amp;ndash; Pension Transformation,21221,21223,3,0.3282275901699032,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16010865,CONSEILLÈRE OU CONSEILLER EN ARCHITECTURE D?AFFAIRES (NIVEAU EXPERT),21221,21231,6,0.1961333655953561,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16023622,Analyste Fonctionnel (Int.) - Ville de Montréal,21221,21223,3,0.6325433136728237,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16023707,Analyste BI (Sr.) - Ville de Québec,21221,21223,2,0.6906641627730834,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16023833,Analyste Fonctionnel (Int.) - Ville de Québec,21221,21223,4,0.6251724155538145,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16024890,Analyste fonctionnel,21221,21223,3,0.6129873941562263,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16025257,Sales Systems Analyst,21221,21223,2,0.555652931974012,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16028120,,21221,,3,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16029361,Program Analyst,21221,21223,5,0.5531327271753695,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16031772,analyste fonctionnel (Sr.) - Ville de Montréal et environ,21221,21223,5,0.5951852947300168,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16031775,analyste BI (Int.) - Ville de Montréal,21221,21223,2,0.701790985522877,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16037207,Records and Information Analyst,21221,21222,7,0.5012675623008437,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16037209,Business &amp; Data Analyst,21221,21223,2,0.4628533844720295,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16044592,Sr. Business Systems Analyst (Payments),21221,21221,1,0.41272744357876245,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16045052,Analytics Analyst,21221,21223,3,0.6721282590984117,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16055253,Maintenance Operations Analyst,21221,21223,8,0.5448820885832872,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16060312,CONSEILLÈRE OU CONSEILLER EN ARCHITECTURE DES TECHNOLOGIES DE L?INFORMATION,21221,21222,5,0.45590951132186186,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16063953,Developer - Digital and Business Solutions,21221,21234,3,0.2819166517430599,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16079937,Business Analyst - Healthcare (Future Opportunities),21221,21223,2,0.4104083663875135,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16083033,Information Management Advisor,21221,21222,5,0.6032879654495906,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16017356,RQ6 - Systems Testing QA Specialist - Senior,21222,21221,2,0.6470780578168024,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16017486,Mortgage Fulfillment Specialist-Remote,21222,21221,2,0.5687403440848321,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16020974,Senior Proposal Specialist,21222,21221,2,0.5562937059087878,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16020975,Campus Store Purchasing Specialist,21222,21221,2,0.5432750257918427,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16022108,Music Producer - Audio Specialist,21222,21221,2,0.5595182711238509,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16025973,Tier 2 I.T. Administrator,21222,21223,3,0.8483582149131379,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16026064,Work From Home Sales Consultant,21222,21233,9,0.1989033968798908,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16027702,Analyste d?affaires,21222,21223,5,0.6509765035069449,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16038222,RQ9 - Systems Testing QA Specialist - Intermediate,21222,21221,2,0.6179226316563949,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16044472,Procurement Supply Chain - Logistics Specialist,21222,21221,2,0.4767567858887932,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16045100,Calgary Police Service - Management Systems Analyst,21222,21223,4,0.5202078777690134,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16047697,RQ5 - Systems Testing QA Specialist - Senior,21222,21221,2,0.6470780578168024,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16053042,Analyste en informatique ? Livraison de projets TI ? Poste remplaçant,21222,21222,1,0.5143951744812667,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16060297,AI Evaluation Expert - Rubric Specialist,21222,21222,1,0.6081389468784385,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16070383,Overnight Call Centre Specialist,21222,21221,2,0.5737925791818186,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16080697,Pre Owned Sales Consultant,21222,21233,9,0.15556030751980016,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16082988,Senior Payroll Specialist - Canada,21222,21221,2,0.5687403440848314,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16083625,"Program Specialist, Math & Science - Secondary (7-12)",21222,21222,1,0.39385601512206136,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16085971,IT Application Analyst,21222,21223,2,0.5500031107022989,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16095807,"Remote E-commerce Specialist (Shopify, WooCommerce)",21222,21221,2,0.5241514513516331,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16026094,Analyste données stratégiques et dossier réussite à la Direction des études,21223,21223,1,0.4655426935450352,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16028990,Snowflake Data Engineer,21223,21231,3,0.23727180972303513,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16031517,,21223,,5,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16032849,Senior Data Management and Configuration Management Specialist,21223,21222,5,0.43623295837555465,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16034739,Database Analyst,21223,21223,1,0.8163632387906268,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16035904,"Operations Support - Analytics, BCI",21223,21223,1,0.3859179715320183,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16043665,"Conseillère, conseiller en architecture et valorisation des données - P-41",21223,21211,2,0.16683606606784984,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16046982,Analyste en données statistiques,21223,21223,1,0.5974114455857347,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16066651,Senior Data Engineer - Microsoft Fabric,21223,21231,3,0.2797103756372493,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16102900,Data Engineer,21223,21231,3,0.23727180972303513,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16036530,IT Analyst ? Developer,21230,21223,4,0.5151403105118542,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16052297,IT Analyst ? QA Developer,21230,21223,4,0.5151403105118542,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16058742,,21230,,6,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16065524,Technicienne-analyste ou technicien-analyste en informatique (programmeur-analyste .net - dynamics 365),21230,21223,3,0.5189342984570765,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16071056,Lead Programmer Analyst,21230,21223,4,0.4932301258564535,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16100712,IT Systems Developer Analyst,21230,21223,2,0.4552385503474009,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16011156,Marketing Cloud Solution Architect (Remote),21231,21222,2,0.1644442959837867,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16011158,Salesforce Industries Cloud Architect (Remote - $00 - $00 Yearly Salary,21231,21223,5,0.102123733218893,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16020960,Full Stack Engineer - Cloud & DevOps - (Remote),21231,21231,1,0.26476611248880927,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16023544,Estimating Administrator,21231,21223,3,0.8217964279469048,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16023638,Full Time Administrator,21231,21223,7,0.8613634942426165,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16024851,Conseiller en architecture organique,21231,21222,2,0.1575601201536261,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16027387,Validation Engineer,21231,21231,1,0.21823218298221228,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16040733,Software Engineer II,21231,21231,1,0.3728690144820486,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16041031,Senior Devops Engineer,21231,21231,1,0.28713903013081843,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16043811,"Conseillère, conseiller en architecture de solution - P-40",21231,21231,1,0.1537068656629372,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16049642,L3 Network  Linux Systems Engineer,21231,21221,2,0.22215077900236702,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16053936,Senior DevOps Engineer,21231,21231,1,0.28713903013081843,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16054608,Cloud Controls Engineer,21231,21231,1,0.28977855705523753,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16060898,Locate Administrator,21231,21223,5,0.8372534019526314,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16070951,HR Administrator,21231,21223,7,0.8613634942426165,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16078357,Bodyshop Administrator - Surrey,21231,21223,7,0.8613634942426165,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16085821,Principal Technical Architect,21231,21220,9,0.05753765011119168,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16097324,RQ0 - DevOPS Cloud Engineer - Senior,21231,21231,1,0.28713903013081843,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16102574,PeopleSoft Administrator,21231,21223,2,0.8336011687461768,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16104055,Senior Software Engineer (Computer Services Officer 4),21231,21231,1,0.3156962046958186,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16024888,Programmeur,21232,21234,2,0.6147559699147075,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16025318,"Software Developer ((React, TypeScript, Node NPM & AI Coding Tools)",21232,21232,1,0.4592305737023004,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16027140,Amazon Connect Developer,21232,21234,2,0.39022805856979764,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16032274,Software Developer - ETL,21232,21232,1,0.4713547411097063,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16035457,SAP ABAP Developer - SAP Technical Services,21232,21234,2,0.40181358885513807,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16054614,Production   Application Support Engineer (Level 3 4),21232,21222,5,0.18725779853524954,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16059604,RQ4 - Software Developer - CRM - Senior,21232,21232,1,0.4618549028719395,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16059626,Oracle DBA & Application Support Engineer,21232,21231,8,0.22281262676736033,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16060677,Senior Manager Cross Process Integration,21232,21222,4,0.18236443679963507,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16060686,AI Deployment &amp; Enablement Manager,21232,21211,7,0.15021974836988075,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16062591,Application Delivery Lead (CLA) - Fraud Management,21232,21222,6,0.22483759101551554,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16063499,AI Infrastructure System Engineering - Team Lead,21232,21231,7,0.25270958093017587,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16063500,Senior System Administrator - CSE Opportunity,21232,21223,8,0.7126282723464595,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16068894,RQ5 - Software Developer - CRM - Senior,21232,21232,1,0.4618549028719395,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16072776,Senior Software Developer,21232,21232,1,0.4618549028719395,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16072823,"Full Stack Developer - Web, Applications, Cloud",21232,21234,2,0.41660466209591884,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16072824,Développeur(se) logiciel.NET .NET Software Developer,21232,21232,1,0.6279169839481091,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16077858,"Sr. Director, Digital Technology Commercial Transformation",21232,21222,6,0.38579137471000974,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16085052,"Senior Software Developer - Pickering, ON",21232,21232,1,0.44660603174876484,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16089400,"Remote Software Developer (VS Code, GitHub, GitLab)",21232,21232,1,0.45827776587391966,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16075987,,21233,,9,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16022127,Social Media Strategist - DTC eCommerce,21234,21223,7,0.28205657307047544,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16025333,"Fractional CFO, DTC   Subscription Ecommerce",21234,21221,5,0.16127478603580536,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16025349,"Fractional CFO, DTC Ecommerce Brand ($50M+)",21234,21221,4,0.20963151442545513,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16025351,"Fractional CFO, DTC Ecommerce Brand",21234,21221,4,0.20963151442545513,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16027390,,21234,,10,0.0,False,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16033434,"Head of Retention & CX, DTC Ecommerce",21234,21221,5,0.1885459863455693,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16036506,FullStack Engineer,21234,21231,10,0.2717403218842498,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16037201,Plugin + Chrome Extension Developer,21234,21234,1,0.3973701419353421,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16039631,Développeur PHP Laravel Senior,21234,21234,1,0.5096972938570055,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16039931,WordPress & Web Application Developer,21234,21234,1,0.39525214023815664,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16041614,Front End Web Developer,21234,21234,1,0.5128289570869157,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16044471,"Senior Backend Engineer ? Java, Kotlin, Springboot, Node.JS",21234,21231,8,0.30756086128732596,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16051549,Front End Engineer,21234,21231,7,0.2811664635870937,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16051552,Backend Engineer,21234,21231,7,0.26804404356361905,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16053933,Full Stack Software Developer,21234,21232,2,0.4700893739703998,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16068582,Web Software Developer - 24-month Term,21234,21232,2,0.430264437716052,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16073768,WordPress   WooCommerce & Shopify Web Developer,21234,21234,1,0.41137482213862864,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16075914,Stagiaire en développement informatique,21234,21222,3,0.530594317422522,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16087640,Analyse développeur intégrateur Odoo,21234,21234,1,0.3823003429484801,True,fixed diagnostic sample; not a held-out training benchmark
+character_labels,2026-11,16101090,Virtual Design and Construction Coordinator,21234,21233,7,0.23041412372958,True,fixed diagnostic sample; not a held-out training benchmark

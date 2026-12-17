@@ -1,0 +1,1 @@
+PASS: Streamlit initial render, French toggle, employment-rate selector, empty NOC scope; no exceptions.

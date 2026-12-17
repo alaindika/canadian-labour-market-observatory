@@ -1,0 +1,125 @@
+{
+  "months": [
+    "2026-11",
+    "2026-10",
+    "2026-09"
+  ],
+  "selected_english_records": 12739,
+  "selected_french_records": 12739,
+  "taxonomy_concepts": 244,
+  "bilingual_concepts": 243,
+  "skill_concepts": 33,
+  "occupation_profiles": 11,
+  "lfs_rows": 1062,
+  "lfs_latest_month": "2026-11",
+  "coverage": [
+    {
+      "source_month": "2026-11",
+      "source_language": "en",
+      "all_source_records": 58935,
+      "selected_records": 10799,
+      "external_records": 10641,
+      "direct_records": 158,
+      "missing_education": 10641,
+      "missing_naics": 10641,
+      "missing_advertised_language": 10510,
+      "repeated_signature_records": 10104,
+      "invalid_salary_records": 0,
+      "requirements_text_available": false
+    },
+    {
+      "source_month": "2026-11",
+      "source_language": "fr",
+      "all_source_records": 58935,
+      "selected_records": 10799,
+      "external_records": 10641,
+      "direct_records": 158,
+      "missing_education": 10641,
+      "missing_naics": 10641,
+      "missing_advertised_language": 10510,
+      "repeated_signature_records": 10104,
+      "invalid_salary_records": 0,
+      "requirements_text_available": false
+    },
+    {
+      "source_month": "2026-10",
+      "source_language": "en",
+      "all_source_records": 59130,
+      "selected_records": 1050,
+      "external_records": 896,
+      "direct_records": 154,
+      "missing_education": 896,
+      "missing_naics": 896,
+      "missing_advertised_language": 801,
+      "repeated_signature_records": 279,
+      "invalid_salary_records": 0,
+      "requirements_text_available": false
+    },
+    {
+      "source_month": "2026-10",
+      "source_language": "fr",
+      "all_source_records": 59130,
+      "selected_records": 1050,
+      "external_records": 896,
+      "direct_records": 154,
+      "missing_education": 896,
+      "missing_naics": 896,
+      "missing_advertised_language": 801,
+      "repeated_signature_records": 277,
+      "invalid_salary_records": 0,
+      "requirements_text_available": false
+    },
+    {
+      "source_month": "2026-09",
+      "source_language": "en",
+      "all_source_records": 52368,
+      "selected_records": 890,
+      "external_records": 727,
+      "direct_records": 163,
+      "missing_education": 727,
+      "missing_naics": 727,
+      "missing_advertised_language": 555,
+      "repeated_signature_records": 86,
+      "invalid_salary_records": 0,
+      "requirements_text_available": false
+    },
+    {
+      "source_month": "2026-09",
+      "source_language": "fr",
+      "all_source_records": 52368,
+      "selected_records": 890,
+      "external_records": 727,
+      "direct_records": 163,
+      "missing_education": 727,
+      "missing_naics": 727,
+      "missing_advertised_language": 555,
+      "repeated_signature_records": 65,
+      "invalid_salary_records": 0,
+      "requirements_text_available": false
+    }
+  ],
+  "refresh_comparison": [
+    {
+      "dataset": "postings",
+      "prior_snapshot_available": true,
+      "changes": 0
+    },
+    {
+      "dataset": "lfs",
+      "prior_snapshot_available": true,
+      "changes": 0
+    }
+  ],
+  "requirements_text_available": false,
+  "model_inference_performed": false,
+  "replication_audit": "reports/replication_summary.json",
+  "outputs": {
+    "lfs.csv": "83749fa254db9c8991ee8098922d0608932301e90eb485ce2a45f950772a7a67",
+    "concepts.csv": "bbf3c7d17af03f3e88eb7fccfbef70603804a71a9aef61b90d1e8709d4e540df",
+    "ratings.csv": "7d8f17f9fd0bcfa2e6bb566c47353d027b95ea48deede612a3aa6d3c69a1b58c",
+    "postings.csv": "7dd7bb6eefb55643ff310a8c01c7f53cd8b6c2723c7a7cbd580d4d12907c8f97",
+    "advertised_pay.csv": "cd2e8a33f4b6e7e2993ff034464deeada1cf023e6400ec6bb623e9f3ee940c8b",
+    "coverage.csv": "92996303332c2e485b03357e2316a209901c35913d9785c0f602fdf8df5f76b6",
+    "record_counts.csv": "63195a507cfb1788b90610215b17ddd3486bc4fb5531437cba2fe9e9c4b313fb"
+  }
+}
