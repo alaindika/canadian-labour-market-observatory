@@ -14,7 +14,7 @@ An independent, bilingual portfolio project by Alain Dika. It combines actual Jo
 - Compared two untuned lexical retrieval baselines using official definition/concept pairs, and compared title retrieval with source-provided NOC codes on a fixed stratified diagnostic sample.
 - Implemented source hashes, coverage audits, repeated-signature flags, SQLite uniqueness constraints, revision comparisons and offline UI tests.
 
-Read `reports/verification.json` for actual test/build evidence. The current local suite contains **41 passing tests**. GitHub CI is configured but has **not been executed remotely**. No cloud resources, paid APIs, model inference or application submissions occurred.
+The suite contains **41 passing tests**, also confirmed by [GitHub Actions run #1](https://github.com/alaindika/canadian-labour-market-observatory/actions/runs/50045458772) on commit `a2ad093fb619584106994df3264e37fcb1127ed2`. [Current CI runs](https://github.com/alaindika/canadian-labour-market-observatory/actions/workflows/tests.yml) show subsequent checks. `reports/verification.json` is the local, pre-publication test/build receipt; its remote-CI and publication flags describe that earlier checkpoint. No cloud resources, paid APIs, model inference or application submissions occurred.
 
 ## The important finding
 
