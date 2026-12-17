@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "verified_at_utc": "2026-12-17T10:41:50.776096+00:00",
+  "months": [
+    "2026-11",
+    "2026-10",
+    "2026-09"
+  ],
+  "sources": [
+    {
+      "url": "https://open.canada.ca/data/api/3/action/package_show?id=ea639e28-c0fc-48bf-b5dd-b8899bd43072",
+      "path": "data/raw/jobbank-catalogue.json",
+      "sha256": "9df1f68fe09db9f91687fbd9c553ad05f24af8046df2ce4df266c76e3b415b74",
+      "bytes": 155415
+    },
+    {
+      "url": "https://open.canada.ca/data/api/3/action/package_show?id=10ce43bd-fb58-4969-806b-4bffebc87bec",
+      "path": "data/raw/oasis-catalogue.json",
+      "sha256": "9727c8619469c2325d312490e189c437aaaf215f1fd77dbf68c997f1d0461afd",
+      "bytes": 80146
+    },
+    {
+      "url": "https://open.canada.ca/data/dataset/ea639e28-c0fc-48bf-b5dd-b8899bd43072/resource/3d8b5b95-44cd-4f5f-8018-b3e2da4beb2a/download/job-bank-open-data-all-job-postings-en-nov2026.csv",
+      "path": "data/raw/jobbank-2026-11-en.csv",
+      "sha256": "2eec6cd90bba9469e9c0238b791d0fed60504964df794b3d7490c86ab69ee18a",
+      "bytes": 52609834,
+      "file_mtime_utc": "2026-12-17T10:39:18.062840+00:00",
+      "verified_at_utc": "2026-12-17T10:40:53.268218+00:00",
+      "kind": "jobbank",
+      "month": "2026-11",
+      "language": "en",
+      "resource_id": "3d8b5b95-44cd-4f5f-8018-b3e2da4beb2a",
+      "licence": "https://open.canada.ca/en/open-government-licence-canada"
+    },
+    {
+      "url": "https://open.canada.ca/data/dataset/ea639e28-c0fc-48bf-b5dd-b8899bd43072/resource/a30d69fc-0b42-4ec1-8513-944ca3ee38a3/download/job-bank-open-data-all-job-postings-fr-nov2026.csv",
+      "path": "data/raw/jobbank-2026-11-fr.csv",
+      "sha256": "7a022880e541628f732beb44c97945bdb9c1b0b72c0f0e1d6f1a7c79198ddcad",
+      "bytes": 62184232,
+      "file_mtime_utc": "2026-12-17T10:39:17.980528+00:00",
+      "verified_at_utc": "2026-12-17T10:40:53.318608+00:00",
+      "kind": "jobbank",
+      "month": "2026-11",
+      "language": "fr",
+      "resource_id": "a30d69fc-0b42-4ec1-8513-944ca3ee38a3",
+      "licence": "https://open.canada.ca/en/open-government-licence-canada"
+    },
+    {
+      "url": "https://open.canada.ca/data/dataset/ea639e28-c0fc-48bf-b5dd-b8899bd43072/resource/271cca4e-ddd6-44b1-a6a1-c105f6a2afa2/download/job-bank-open-data-all-job-postings-en-oct2026.csv",
+      "path": "data/raw/jobbank-2026-10-en.csv",
+      "sha256": "07751bcfd66148a419f96d354a2c595d2b7898d893c1b2604adfd47b0b42244f",
+      "bytes": 52295194,
+      "file_mtime_utc": "2026-12-17T10:41:04.865375+00:00",
+      "verified_at_utc": "2026-12-17T10:41:04.909712+00:00",
+      "kind": "jobbank",
+      "month": "2026-10",
+      "language": "en",
+      "resource_id": "271cca4e-ddd6-44b1-a6a1-c105f6a2afa2",
+      "licence": "https://open.canada.ca/en/open-government-licence-canada"
+    },
+    {
+      "url": "https://open.canada.ca/data/dataset/ea639e28-c0fc-48bf-b5dd-b8899bd43072/resource/9f3453c8-9dee-4054-af86-46d3e2579330/download/job-bank-open-data-all-job-postings-fr-oct2026.csv",
+      "path": "data/raw/jobbank-2026-10-fr.csv",
+      "sha256": "1482baf3cdc5365778f0018f73cec8a5969531203458f7b0a3c029b18204dece",
+      "bytes": 62824610,
+      "file_mtime_utc": "2026-12-17T10:41:14.229614+00:00",
+      "verified_at_utc": "2026-12-17T10:41:14.275418+00:00",
+      "kind": "jobbank",
+      "month": "2026-10",
+      "language": "fr",
+      "resource_id": "9f3453c8-9dee-4054-af86-46d3e2579330",
+      "licence": "https://open.canada.ca/en/open-government-licence-canada"
+    },
+    {
+      "url": "https://open.canada.ca/data/dataset/ea639e28-c0fc-48bf-b5dd-b8899bd43072/resource/03523cbf-a005-40ee-81ad-aca5bb74cf03/download/job-bank-open-data-all-job-postings-en-sept2026.csv",
+      "path": "data/raw/jobbank-2026-09-en.csv",
+      "sha256": "0952ffeea10eb20e9b794c1e695140cfb93529e58a88b0382d9d7b88f5eb548c",
+      "bytes": 46462508,
+      "file_mtime_utc": "2026-12-17T10:41:21.581800+00:00",
+      "verified_at_utc": "2026-12-17T10:41:21.615311+00:00",
+      "kind": "jobbank",
+      "month": "2026-09",
+      "language": "en",
+      "resource_id": "03523cbf-a005-40ee-81ad-aca5bb74cf03",
+      "licence": "https://open.canada.ca/en/open-government-licence-canada"
+    },
+    {
+      "url": "https://open.canada.ca/data/dataset/ea639e28-c0fc-48bf-b5dd-b8899bd43072/resource/8f70a8c8-c674-4ddc-93e2-f3942a2a0ac8/download/job-bank-open-data-all-job-postings-fr-sept2026.csv",
+      "path": "data/raw/jobbank-2026-09-fr.csv",
+      "sha256": "49838f3b23b93c0fa44d65b93d75a9cb313efc8ca3d15004894fc4e794c30ce6",
+      "bytes": 55997110,
+      "file_mtime_utc": "2026-12-17T10:41:30.194018+00:00",
+      "verified_at_utc": "2026-12-17T10:41:30.237764+00:00",
+      "kind": "jobbank",
+      "month": "2026-09",
+      "language": "fr",
+      "resource_id": "8f70a8c8-c674-4ddc-93e2-f3942a2a0ac8",
+      "licence": "https://open.canada.ca/en/open-government-licence-canada"
+    },
+    {
+      "url": "https://open.canada.ca/data/dataset/10ce43bd-fb58-4969-806b-4bffebc87bec/resource/2a7a17bf-b67c-4fc2-b636-959c7f1d7ae4/download/guide_oasis_2025_v4.0.csv",
+      "path": "data/raw/oasis-0.csv",
+      "sha256": "55a1bdc0482a19934b58b779e5fe3b8e07cc7f759903f601a7fa0510ffebd705",
+      "bytes": 54487,
+      "file_mtime_utc": "2026-12-17T10:39:16.131687+00:00",
+      "verified_at_utc": "2026-12-17T10:41:30.240330+00:00",
+      "kind": "oasis_taxonomy",
+      "language": "en",
+      "resource_id": "2a7a17bf-b67c-4fc2-b636-959c7f1d7ae4",
+      "licence": "https://open.canada.ca/en/open-government-licence-canada",
+      "version": "2025 v1.0"
+    },
+    {
+      "url": "https://open.canada.ca/data/dataset/10ce43bd-fb58-4969-806b-4bffebc87bec/resource/d7e31a9c-48ca-445e-b3c0-4fdc2f5514fd/download/guide-2025-version-4.0-fr.csv",
+      "path": "data/raw/oasis-1.csv",
+      "sha256": "048d25c43f57ad5c270904e527aebfcf7a4c32b2744ebd58e4f3bea88ed92307",
+      "bytes": 66646,
+      "file_mtime_utc": "2026-12-17T10:39:16.147374+00:00",
+      "verified_at_utc": "2026-12-17T10:41:30.240590+00:00",
+      "kind": "oasis_taxonomy",
+      "language": "fr",
+      "resource_id": "d7e31a9c-48ca-445e-b3c0-4fdc2f5514fd",
+      "licence": "https://open.canada.ca/en/open-government-licence-canada",
+      "version": "2025 v1.0"
+    },
+    {
+      "url": "https://open.canada.ca/data/dataset/10ce43bd-fb58-4969-806b-4bffebc87bec/resource/bd9cf3f2-4cd5-47b1-ba74-ab68cd0a941b/download/skills_oasis_2025_v1.1.csv",
+      "path": "data/raw/oasis-2.csv",
+      "sha256": "b04e3028168086058a6e10128046031d62f9dd3e3dd5955a61b8db57a1a6a627",
+      "bytes": 97132,
+      "file_mtime_utc": "2026-12-17T10:39:16.271279+00:00",
+      "verified_at_utc": "2026-12-17T10:41:30.240716+00:00",
+      "kind": "oasis_ratings",
+      "language": "en",
+      "resource_id": "bd9cf3f2-4cd5-47b1-ba74-ab68cd0a941b",
+      "licence": "https://open.canada.ca/en/open-government-licence-canada",
+      "version": "2025 v1.0"
+    },
+    {
+      "url": "https://open.canada.ca/data/dataset/10ce43bd-fb58-4969-806b-4bffebc87bec/resource/768cabef-b0f7-4623-b606-659a5ca46ab2/download/competences_sipec_2025_v1.1.csv",
+      "path": "data/raw/oasis-3.csv",
+      "sha256": "234ccdc9a1a0ab2c21e5ef0a043f647c0c0f19fb41d7d943365dccbb5f8e9def",
+      "bytes": 117014,
+      "file_mtime_utc": "2026-12-17T10:39:16.349470+00:00",
+      "verified_at_utc": "2026-12-17T10:41:30.240971+00:00",
+      "kind": "oasis_ratings",
+      "language": "fr",
+      "resource_id": "768cabef-b0f7-4623-b606-659a5ca46ab2",
+      "licence": "https://open.canada.ca/en/open-government-licence-canada",
+      "version": "2025 v1.0"
+    },
+    {
+      "url": "https://www150.statcan.gc.ca/n1/tbl/csv/14100287-eng.zip",
+      "path": "data/raw/lfs.zip",
+      "sha256": "64764d24b7f0bd6e00cb22b652794ca591051cb4afbde5ae21755f453787cd7c",
+      "bytes": 60748256,
+      "file_mtime_utc": "2026-12-17T10:41:50.722538+00:00",
+      "verified_at_utc": "2026-12-17T10:41:50.775295+00:00",
+      "kind": "lfs",
+      "table": "14-10-0287-01",
+      "api": "https://www150.statcan.gc.ca/t1/wds/rest/getFullTableDownloadCSV/14100287/en",
+      "licence": "https://www.statcan.gc.ca/en/reference/licence"
+    }
+  ]
+}
