@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "canadian-labour-market-observatory"
+version = "0.2.0"
+description = "Auditable Canadian labour-market evidence from Job Bank, OaSIS and Statistics Canada"
+requires-python = ">=3.11"
+dependencies = ["pandas==2.2.3", "numpy==2.3.5", "plotly==6.5.0", "streamlit==1.52.2", "requests==2.32.5", "scikit-learn==1.8.0"]
+
+[project.optional-dependencies]
+test = ["pytest==9.0.2"]
+
+[project.scripts]
+observatory = "observatory.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
